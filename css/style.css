@@ -2456,11 +2456,11 @@ a.news-card .card-link {
 }
 
 .podcast-logo {
-  width: 140px;
+  width: 180px;
   height: 140px;
   border-radius: var(--radius-sm);
   object-fit: contain;
-  background: rgba(255, 255, 255, .05);
+  background: var(--white);
   border: var(--border-w) solid var(--border-inverse);
   padding: var(--space-4);
 }
