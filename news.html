@@ -81,18 +81,28 @@
     <div class="container">
       <span class="overline">News &amp; Press</span>
       <h1>Latest Updates</h1>
-      <p>Stay informed about the latest developments, announcements, and milestones from the CEO Roundtable on Cancer.</p>
+      <p>Stay informed about the latest developments, announcements, and milestones from the CEO Roundtable on Cancer and Project Data Sphere&reg;.</p>
     </div>
   </section>
 
   <!-- Press Releases -->
   <section class="section">
     <div class="container">
-      <div class="news-grid">
+      <div class="section-header fade-in">
+        <span class="overline">Press Releases</span>
+        <h2>Announcements</h2>
+        <p>News from the CEO Roundtable on Cancer and Project Data Sphere&reg;, its independent subsidiary.</p>
+      </div>
+      <div class="ds-filters fade-in" role="group" aria-label="Filter press releases by organization" id="newsFilters">
+        <button type="button" class="ds-chip is-active" data-topic="all" aria-pressed="true">All</button>
+        <button type="button" class="ds-chip" data-topic="ceort" aria-pressed="false">CEO Roundtable on Cancer</button>
+        <button type="button" class="ds-chip" data-topic="pds" aria-pressed="false">Project Data Sphere</button>
+      </div>
+      <div class="news-grid" id="newsGrid">
 
         <!-- 2025 -->
 
-        <a href="https://www.einpresswire.com/article/828095043/ceo-roundtable-on-cancer-appoints-two-esteemed-oncology-leaders-to-life-sciences-council?promo=4700" class="news-card fade-in" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;">
+        <a href="https://www.einpresswire.com/article/828095043/ceo-roundtable-on-cancer-appoints-two-esteemed-oncology-leaders-to-life-sciences-council?promo=4700" class="news-card fade-in" data-topic="ceort" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;">
           <div class="news-card-image">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="color: var(--ink-700)"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
           </div>
@@ -104,9 +114,20 @@
           </div>
         </a>
 
+        <div class="news-card fade-in" data-topic="pds">
+          <div class="news-card-image">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="color: var(--pds-blue-700)"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          </div>
+          <div class="news-card-body">
+            <div class="date">2025</div>
+            <h3>FDA Grand Rounds Features the Images and Algorithms Program</h3>
+            <p>Project Data Sphere presents preliminary autoRECIST results at FDA Research Grand Rounds, advancing AI-driven tumor assessment.</p>
+          </div>
+        </div>
+
         <!-- 2024 -->
 
-        <a href="https://www.einpresswire.com/article/704672967/ceo-roundtable-on-cancer-and-project-data-sphere-announce-new-icd-10-cm-codes-for-immune-related-adverse-events?promo=4700" class="news-card fade-in" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;">
+        <a href="https://www.einpresswire.com/article/704672967/ceo-roundtable-on-cancer-and-project-data-sphere-announce-new-icd-10-cm-codes-for-immune-related-adverse-events?promo=4700" class="news-card fade-in" data-topic="pds" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;">
           <div class="news-card-image">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="color: var(--pds-blue-700)"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
           </div>
@@ -118,7 +139,7 @@
           </div>
         </a>
 
-        <a href="https://www.einpresswire.com/article/696793156/ceo-roundtable-on-cancer-presents-spirit-of-health-award-to-gail-stephens-and-sas?promo=4700" class="news-card fade-in" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;">
+        <a href="https://www.einpresswire.com/article/696793156/ceo-roundtable-on-cancer-presents-spirit-of-health-award-to-gail-stephens-and-sas?promo=4700" class="news-card fade-in" data-topic="ceort" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;">
           <div class="news-card-image">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="color: var(--gold-700)"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
           </div>
@@ -130,7 +151,7 @@
           </div>
         </a>
 
-        <a href="https://www.einpresswire.com/article/691384308/dr-sean-khozin-appointed-chief-executive-officer-of-ceo-roundtable-on-cancer?promo=4700" class="news-card fade-in" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;">
+        <a href="https://www.einpresswire.com/article/691384308/dr-sean-khozin-appointed-chief-executive-officer-of-ceo-roundtable-on-cancer?promo=4700" class="news-card fade-in" data-topic="ceort" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;">
           <div class="news-card-image">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="color: var(--ink-700)"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
           </div>
@@ -142,7 +163,7 @@
           </div>
         </a>
 
-        <a href="https://www.einpresswire.com/newsroom/ceort/?promo=4700" class="news-card fade-in" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;">
+        <a href="https://www.einpresswire.com/newsroom/ceort/?promo=4700" class="news-card fade-in" data-topic="ceort" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;">
           <div class="news-card-image">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="color: var(--gold-700)"><path d="M12 15l-2 5l9-11h-5l2-5L7 15z"/></svg>
           </div>
@@ -154,7 +175,7 @@
           </div>
         </a>
 
-        <a href="https://www.einpresswire.com/article/685187674/merck-kgaas-peter-guenter-elected-to-ceo-roundtable-on-cancer-board-of-directors?promo=4700" class="news-card fade-in" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;">
+        <a href="https://www.einpresswire.com/article/685187674/merck-kgaas-peter-guenter-elected-to-ceo-roundtable-on-cancer-board-of-directors?promo=4700" class="news-card fade-in" data-topic="ceort" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;">
           <div class="news-card-image">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="color: var(--ink-700)"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
           </div>
@@ -166,7 +187,7 @@
           </div>
         </a>
 
-        <a href="https://www.einpresswire.com/article/683565087/policymakers-patients-and-industry-join-ceort-and-nmqf-to-raise-alarm-of-cancer-disparities-in-minoritized-communities?promo=4700" class="news-card fade-in" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;">
+        <a href="https://www.einpresswire.com/article/683565087/policymakers-patients-and-industry-join-ceort-and-nmqf-to-raise-alarm-of-cancer-disparities-in-minoritized-communities?promo=4700" class="news-card fade-in" data-topic="ceort" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;">
           <div class="news-card-image">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="color: var(--ink-600)"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
           </div>
@@ -178,7 +199,7 @@
           </div>
         </a>
 
-        <a href="https://www.einpresswire.com/article/681657843/project-data-sphere-and-qure-ai-combine-big-pharma-insights-with-deep-ai-to-drive-cancer-care-forward?promo=4700" class="news-card fade-in" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;">
+        <a href="https://www.einpresswire.com/article/681657843/project-data-sphere-and-qure-ai-combine-big-pharma-insights-with-deep-ai-to-drive-cancer-care-forward?promo=4700" class="news-card fade-in" data-topic="pds" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;">
           <div class="news-card-image">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="color: var(--pds-blue-700)"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
           </div>
@@ -192,7 +213,7 @@
 
         <!-- 2023 -->
 
-        <a href="https://www.einpresswire.com/article/675858731/ceo-roundtable-on-cancer-welcomes-two-new-members?promo=4700" class="news-card fade-in" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;">
+        <a href="https://www.einpresswire.com/article/675858731/ceo-roundtable-on-cancer-welcomes-two-new-members?promo=4700" class="news-card fade-in" data-topic="ceort" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;">
           <div class="news-card-image">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="color: var(--ink-600)"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
           </div>
@@ -204,7 +225,7 @@
           </div>
         </a>
 
-        <a href="https://www.einpresswire.com/article/668729104/ceo-roundtable-on-cancer-and-national-minority-quality-forum-collaborate-on-cancer-stage-shifting-initiative?promo=4700" class="news-card fade-in" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;">
+        <a href="https://www.einpresswire.com/article/668729104/ceo-roundtable-on-cancer-and-national-minority-quality-forum-collaborate-on-cancer-stage-shifting-initiative?promo=4700" class="news-card fade-in" data-topic="ceort" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;">
           <div class="news-card-image">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="color: var(--gold-700)"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
           </div>
@@ -216,7 +237,7 @@
           </div>
         </a>
 
-        <div class="news-card fade-in">
+        <div class="news-card fade-in" data-topic="ceort">
           <div class="news-card-image">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="color: var(--gold-700)"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
           </div>
@@ -227,7 +248,7 @@
           </div>
         </div>
 
-        <a href="https://www.einpresswire.com/article/580897868/five-companies-join-ceo-roundtable-on-cancer-to-reduce-cancer-s-toll?promo=4700" class="news-card fade-in" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;">
+        <a href="https://www.einpresswire.com/article/580897868/five-companies-join-ceo-roundtable-on-cancer-to-reduce-cancer-s-toll?promo=4700" class="news-card fade-in" data-topic="ceort" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;">
           <div class="news-card-image">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="color: var(--ink-600)"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
           </div>
@@ -241,7 +262,7 @@
 
         <!-- 2022 -->
 
-        <a href="https://www.einpresswire.com/newsroom/ceort/?promo=4700" class="news-card fade-in" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;">
+        <a href="https://www.einpresswire.com/newsroom/ceort/?promo=4700" class="news-card fade-in" data-topic="ceort" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;">
           <div class="news-card-image">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="color: var(--gold-700)"><path d="M12 15l-2 5l9-11h-5l2-5L7 15z"/></svg>
           </div>
@@ -253,7 +274,7 @@
           </div>
         </a>
 
-        <div class="news-card fade-in">
+        <div class="news-card fade-in" data-topic="pds">
           <div class="news-card-image">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="color: var(--pds-blue-700)"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
           </div>
@@ -264,7 +285,7 @@
           </div>
         </div>
 
-        <div class="news-card fade-in">
+        <div class="news-card fade-in" data-topic="pds">
           <div class="news-card-image">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="color: var(--pds-blue-700)"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
           </div>
@@ -279,8 +300,26 @@
     </div>
   </section>
 
+  <!-- Media Coverage -->
+  <section class="section section-gray" id="coverage">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="overline">Media Coverage</span>
+        <h2>In the Press</h2>
+        <p>Selected coverage of the CEO Roundtable on Cancer and Project Data Sphere in trade, business, and scientific press.</p>
+      </div>
+      <div class="ds-filters fade-in" role="group" aria-label="Filter coverage by period" id="coverageFilters">
+        <button type="button" class="ds-chip is-active" data-period="all" aria-pressed="true">All</button>
+        <button type="button" class="ds-chip" data-period="2019-2099" aria-pressed="false">2019 to Present</button>
+        <button type="button" class="ds-chip" data-period="2015-2018" aria-pressed="false">2015 to 2018</button>
+        <button type="button" class="ds-chip" data-period="2012-2014" aria-pressed="false">2012 to 2014</button>
+      </div>
+      <ul class="ds-media news-coverage fade-in" id="coverageList"></ul>
+    </div>
+  </section>
+
   <!-- Press Contact -->
-  <section class="section section-gray">
+  <section class="section">
     <div class="container">
       <div class="section-header fade-in">
         <span class="overline">Media</span>
@@ -344,5 +383,6 @@
   </footer>
 
   <script src="js/main.js"></script>
+  <script src="js/news.js"></script>
 </body>
 </html>
