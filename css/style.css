@@ -4987,3 +4987,37 @@ body:not(.protected-unlocked) .lock-bar {
   .pds-feature-stats { grid-template-columns: repeat(2, 1fr); }
   .pds-feature-logo { height: 40px; }
 }
+
+/* Homepage hero: Project Data Sphere callout */
+.hero-pds {
+  display: flex; align-items: center; gap: var(--space-7);
+  margin-top: var(--space-10); max-width: 760px;
+  padding: var(--space-5) var(--space-7);
+  background: rgba(255, 255, 255, 0.06);
+  border: var(--border-w) solid rgba(255, 255, 255, 0.18);
+  border-radius: var(--radius-md);
+  position: relative; color: var(--white);
+  transition: var(--transition-color);
+}
+.hero-pds::before { content: ""; position: absolute; left: -1px; top: -1px; bottom: -1px; width: 3px; background: var(--gradient-sphere); border-radius: var(--radius-md) 0 0 var(--radius-md); }
+.hero-pds:hover { background: rgba(255, 255, 255, 0.11); border-color: rgba(255, 255, 255, 0.32); }
+.hero-pds-logo { flex: none; background: var(--white); border-radius: var(--radius-sm); padding: var(--space-3) var(--space-4); }
+.hero-pds-logo img { display: block; height: 30px; width: auto; }
+.hero-pds-text { flex: 1; min-width: 0; }
+.hero-pds-eyebrow { display: block; font-family: var(--font-caps); font-size: var(--text-xs); letter-spacing: var(--tracking-caps); text-transform: uppercase; color: var(--gold-400); margin-bottom: var(--space-1); }
+.hero-pds-line { display: block; font-size: var(--text-body, 15px); color: var(--white); line-height: 1.45; }
+.hero-pds-go { flex: none; font: var(--type-label); color: var(--white); white-space: nowrap; }
+.hero-pds:hover .hero-pds-go .arrow { transform: translateX(3px); }
+@media (max-width: 768px) {
+  .hero-pds { flex-wrap: wrap; gap: var(--space-4); }
+  .hero-pds-go { width: 100%; }
+}
+
+/* Rotating sphere canvases */
+.ds-hero-media { background: var(--ink-800); z-index: 0; }
+.ds-hero-inner { z-index: 1; }
+.ds-hero-sphere { position: absolute; top: 50%; right: 3vw; transform: translateY(-50%); width: min(46vw, 640px); height: min(46vw, 640px); display: block; }
+.ds-hero-media::after { z-index: 1; background: linear-gradient(90deg, rgba(26, 26, 46, .92) 0%, rgba(26, 26, 46, .6) 40%, rgba(26, 26, 46, 0) 62%); }
+.pds-feature-media .pds-feature-sphere { display: block; width: 100%; aspect-ratio: 1 / 1; max-width: 520px; margin: 0 auto; }
+@media (max-width: 1024px) { .pds-feature-media .pds-feature-sphere { max-width: 360px; } }
+@media (max-width: 768px) { .ds-hero-sphere { right: -30vw; width: 110vw; height: 110vw; } }
