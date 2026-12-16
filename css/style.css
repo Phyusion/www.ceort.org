@@ -4955,3 +4955,35 @@ body:not(.protected-unlocked) .lock-bar {
   .ds-program, .ds-slice { transition: none; }
   .ds-program:hover { transform: none; }
 }
+
+/* ==========================================================================
+   Homepage: Project Data Sphere feature band
+   ========================================================================== */
+.pds-feature { position: relative; background: var(--white); }
+.pds-feature-rule { position: absolute; top: 0; left: 0; right: 0; height: 4px; background: var(--gradient-sphere); }
+.pds-feature-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: var(--space-11); align-items: center; }
+.pds-feature-logo { display: block; height: 52px; width: auto; margin-bottom: var(--space-8); }
+.pds-feature-body .overline { display: block; }
+.pds-feature-body h2 { margin: var(--space-3) 0 var(--space-6); }
+.pds-feature-body h2::after { content: ""; display: block; width: 56px; height: var(--rule-accent-w); background: var(--gradient-sphere); margin-top: var(--space-6); }
+.pds-feature-body .lead-text { max-width: 640px; }
+.pds-feature-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-7); margin: var(--space-9) 0; padding: var(--space-7) 0; border-top: var(--border-w) solid var(--border-hairline); border-bottom: var(--border-w) solid var(--border-hairline); }
+.pds-feature-stat .num { display: block; font-family: var(--font-display); font-weight: 300; font-size: 40px; line-height: 1.06; color: var(--ink-900); }
+.pds-feature-stat .num::after { content: ""; display: block; width: 32px; height: 2px; background: var(--pds-blue-600); margin: var(--space-3) 0; }
+.pds-feature-stat .label { display: block; font: var(--type-label); text-transform: uppercase; letter-spacing: var(--tracking-caps); font-size: var(--text-xs); color: var(--text-muted); }
+.pds-feature-cta { display: flex; gap: var(--space-5); flex-wrap: wrap; }
+.pds-feature-media img { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--radius-md); border: var(--border-w) solid var(--border-hairline); }
+.pds-feature .pds-examples-grid { margin-top: var(--space-12); }
+
+/* News & Press: filters and coverage */
+.news-card[hidden] { display: none; }
+.section-gray .news-coverage a:hover { background: var(--white); }
+
+@media (max-width: 1024px) {
+  .pds-feature-grid { grid-template-columns: 1fr; gap: var(--space-9); }
+  .pds-feature-media { order: -1; }
+}
+@media (max-width: 768px) {
+  .pds-feature-stats { grid-template-columns: repeat(2, 1fr); }
+  .pds-feature-logo { height: 40px; }
+}
