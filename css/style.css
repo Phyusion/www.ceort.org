@@ -2188,6 +2188,42 @@ a.news-card .card-link {
   flex-shrink: 0;
 }
 
+/* CEO film (homepage) */
+.ceo-film-intro {
+  max-width: 720px;
+  margin: 0 0 var(--space-7);
+}
+
+.ceo-film-frame {
+  max-width: 960px;
+  border: var(--border-w) solid var(--border-hairline);
+  border-top: var(--rule-accent-w) solid var(--gold-500);
+  border-radius: 0 0 var(--radius-md) var(--radius-md);
+  background: var(--ink-900);
+  overflow: hidden;
+}
+
+.ceo-film-frame video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: var(--ink-900);
+}
+
+.senior-avatar-photo {
+  width: 96px;
+  height: 96px;
+  overflow: hidden;
+  background: var(--surface-alt);
+}
+
+.senior-avatar-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
 .senior-body {
   flex: 1;
   min-width: 0;
