@@ -91,11 +91,8 @@
     if (next) next.addEventListener('click', function () { if (t.get() < t.count - 1) t.show(t.get() + 1); });
   })();
 
-  /* ---------- Organ-system explorer ---------- */
-  (function () {
-    var tl = $('.pg-organ-list');
-    if (tl) tabs(tl, { orientation: 'vertical' });
-  })();
+  /* ---------- Organ-system explorer (bar chart as tabs) and code anatomy ---------- */
+  $$('.pg-organ-list, .pg-bars, .pg-code-parts').forEach(function (tl) { tabs(tl); });
 
   /* ---------- Milestone filter ---------- */
   (function () {
@@ -107,7 +104,7 @@
     function apply(f) {
       var n = 0;
       items.forEach(function (li) {
-        var on = f === 'all' || li.getAttribute('data-cat') === f;
+        var on = f === 'all' || (' ' + li.getAttribute('data-cat') + ' ').indexOf(' ' + f + ' ') > -1;
         li.hidden = !on;
         if (on) n++;
       });
