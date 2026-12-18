@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>autoRECIST: Images and Algorithms Program - CEO Roundtable on Cancer</title>
+  <meta name="description" content="Two expert radiologists agree on tumor response only about 70% of the time. autoRECIST, a Project Data Sphere program, applies deep learning to make RECIST tumor measurement reproducible.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#1a1a2e">
+  <link rel="canonical" href="https://www.ceort.org/autorecist.html">
+  <link rel="icon" href="images/favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="autoRECIST: A Reproducible Ruler for Cancer Drugs">
+  <meta property="og:description" content="In 13,677 paired reads, two radiologists agreed on tumor response 69.5% of the time. autoRECIST automates RECIST 1.1 to remove that variability.">
+  <meta property="og:url" content="https://www.ceort.org/autorecist.html">
+  <meta property="og:image" content="https://www.ceort.org/images/autorecist.png">
+  <meta property="og:site_name" content="CEO Roundtable on Cancer">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="autoRECIST: A Reproducible Ruler for Cancer Drugs">
+  <meta name="twitter:description" content="Explore 13,677 paired tumor reads, what reader disagreement costs a trial, and how autoRECIST automates the measurement.">
+  <meta name="twitter:image" content="https://www.ceort.org/images/autorecist.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.ceort.org/" },
+      { "@type": "ListItem", "position": 2, "name": "Initiatives", "item": "https://www.ceort.org/initiatives.html" },
+      { "@type": "ListItem", "position": 3, "name": "autoRECIST" }
+    ]
+  }
+  </script>
+</head>
+<body class="ds-page pg-page">
+
+  <!-- Header -->
+  <header class="site-header" id="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <img src="images/logo.png" alt="CEO Roundtable on Cancer" class="logo-img">
+      </a>
+      <nav class="nav-main" id="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="initiatives.html" class="active">Initiatives</a>
+        <a href="project-data-sphere.html">Data Sphere</a>
+        <a href="members.html">Members</a>
+        <a href="events.html">Events</a>
+        <a href="news.html">News</a>
+        <a href="members-only.html" class="nav-portal"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>Member Portal</a>
+        <span class="nav-actions">
+          <a href="donate.html" class="btn btn-gold btn-sm">Donate</a>
+          <a href="contact.html" class="btn btn-secondary btn-sm">Get Involved <span class="arrow">&rarr;</span></a>
+        </span>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+    <main id="main">
+
+  <!-- Hero -->
+  <section class="ds-hero pg-hero ar-hero">
+    <div class="ds-hero-media" aria-hidden="true">
+      <svg class="ar-scan" viewBox="0 0 600 600" role="presentation" focusable="false">
+        <defs>
+          <radialGradient id="arBody" cx="50%" cy="48%" r="55%"><stop offset="0" stop-color="#3D3D52" stop-opacity=".55"/><stop offset="1" stop-color="#1A1A2E" stop-opacity="0"/></radialGradient>
+          <linearGradient id="arSweep" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8FA9D0" stop-opacity="0"/><stop offset=".5" stop-color="#8FA9D0" stop-opacity=".22"/><stop offset="1" stop-color="#8FA9D0" stop-opacity="0"/></linearGradient>
+          <clipPath id="arClip"><ellipse cx="300" cy="300" rx="250" ry="200"/></clipPath>
+        </defs>
+        <g class="ar-scan-grid">
+          <circle cx="300" cy="300" r="290"/><circle cx="300" cy="300" r="270"/>
+          <line x1="300" y1="0" x2="300" y2="22"/><line x1="300" y1="578" x2="300" y2="600"/><line x1="0" y1="300" x2="22" y2="300"/><line x1="578" y1="300" x2="600" y2="300"/>
+        </g>
+        <ellipse cx="300" cy="300" rx="250" ry="200" fill="url(#arBody)" class="ar-scan-body"/>
+        <g clip-path="url(#arClip)">
+          <path class="ar-scan-organ" d="M190 170c-50 10-80 70-78 135 2 60 30 105 80 110 40 4 62-30 66-80 4-55-4-110-20-140-10-18-26-28-48-25z"/>
+          <path class="ar-scan-organ" d="M410 170c50 10 80 70 78 135-2 60-30 105-80 110-40 4-62-30-66-80-4-55 4-110 20-140 10-18 26-28 48-25z"/>
+          <circle class="ar-scan-organ ar-scan-bone" cx="300" cy="430" r="26"/>
+          <circle class="ar-scan-organ" cx="300" cy="300" r="34"/>
+          <path class="ar-scan-lesion ar-scan-lesion-sm" d="M178 330c8-6 22-5 27 4 5 10-2 22-14 23-12 1-21-6-21-14 0-5 3-10 8-13z"/>
+          <path class="ar-scan-lesion" d="M392 226c22-14 56-10 70 12 14 22 8 54-16 66-24 12-60 8-72-14-12-22-4-50 18-64z"/>
+          <path class="ar-scan-contour" d="M392 226c22-14 56-10 70 12 14 22 8 54-16 66-24 12-60 8-72-14-12-22-4-50 18-64z"/>
+          <rect class="ar-scan-sweep" x="40" y="-90" width="520" height="90" fill="url(#arSweep)"/>
+        </g>
+        <g class="ar-scan-readers">
+          <g class="ar-reader ar-reader-a"><line x1="372" y1="246" x2="470" y2="282"/><circle cx="372" cy="246" r="3.5"/><circle cx="470" cy="282" r="3.5"/><text x="478" y="300">Reader A</text></g>
+          <g class="ar-reader ar-reader-b"><line x1="388" y1="300" x2="452" y2="222"/><circle cx="388" cy="300" r="3.5"/><circle cx="452" cy="222" r="3.5"/><text x="420" y="204">Reader B</text></g>
+          <g class="ar-reader ar-reader-m"><text x="330" y="352">Algorithm: whole volume</text></g>
+        </g>
+      </svg>
+    </div>
+    <div class="container ds-hero-inner">
+      <nav class="pg-crumbs" aria-label="Breadcrumb">
+        <a href="index.html">Home</a><span aria-hidden="true">/</span><a href="initiatives.html">Initiatives</a><span aria-hidden="true">/</span><span aria-current="page">autoRECIST</span>
+      </nav>
+      <span class="overline">Project Data Sphere&reg; Images and Algorithms Program</span>
+      <h1>autoRECIST</h1>
+      <p class="ds-hero-lead">Two expert radiologists reading the same scan agree on a tumor&rsquo;s response only about 70% of the time. autoRECIST applies deep learning to make the measurement behind cancer drug approvals reproducible.</p>
+      <div class="ds-hero-buttons">
+        <a href="#ruler" class="btn btn-primary">Read a Scan <span class="arrow">&rarr;</span></a>
+        <a href="#readers" class="btn btn-secondary">Explore the 13,677 Reads</a>
+      </div>
+      <div class="ds-sphere-rule" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <!-- In-page navigation -->
+  <nav class="ds-subnav" id="dsSubnav" aria-label="autoRECIST program sections">
+    <div class="container">
+      <ul>
+        <li><a href="#overview">Overview</a></li>
+        <li><a href="#ruler">The Ruler</a></li>
+        <li><a href="#readers">Two Readers</a></li>
+        <li><a href="#cost">The Cost</a></li>
+        <li><a href="#machines">Algorithms</a></li>
+        <li><a href="#evidence">Evidence</a></li>
+        <li><a href="#ttbi">Beyond RECIST</a></li>
+        <li><a href="#milestones">Timeline</a></li>
+        <li><a href="#people">People</a></li>
+        <li><a href="#references">References</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Overview -->
+  <section class="section" id="overview">
+    <div class="container">
+      <div class="pg-overview fade-in">
+        <div>
+          <div class="section-header section-header-left">
+            <span class="overline">Executive Summary</span>
+            <h2>A Reproducible Ruler for Cancer Drugs</h2>
+            <p>For twenty-five years, nearly every solid-tumor drug approved on tumor-based endpoints has rested on one convention: RECIST, which measures lesion diameters by hand on CT. We are building the machine-read alternative, with the trial imaging, investigators, and regulators needed to validate it.</p>
+          </div>
+        </div>
+        <aside class="pg-gaps">
+          <h3>Program at a Glance</h3>
+          <dl class="pg-outcomes">
+            <div><dt>Goal</dt><dd>Automate and standardize RECIST 1.1 tumor response assessment, removing the variability between human readers.</dd></div>
+            <div><dt>Leads</dt><dd>Dr. Lawrence H. Schwartz and Dr. Binsheng Zhao, Columbia University Irving Medical Center.</dd></div>
+            <div><dt>Data</dt><dd>Closed-access clinical trial imaging paired with patient outcomes, through Project Data Sphere.</dd></div>
+            <div><dt>Regulatory</dt><dd>Developed in consultation with the FDA; named in the FDA&ndash;PDS Public-Private Partnership renewed in 2022.</dd></div>
+            <div><dt>Support</dt><dd>Johnson &amp; Johnson, Merck, and Amgen.</dd></div>
+            <div><dt>Next</dt><dd>The <a href="ttbi.html">Total Tumor Burden Index</a>, a volumetric measure built with SAS Institute.</dd></div>
+          </dl>
+        </aside>
+      </div>
+
+      <div class="ds-stats fade-in">
+        <div class="ds-stat"><span class="ds-stat-num">13,677</span><span class="ds-stat-label">Paired Reads</span><span class="ds-stat-note">Investigator and blinded central radiologist, a decade of FDA registration trials</span></div>
+        <div class="ds-stat"><span class="ds-stat-num">69.5%</span><span class="ds-stat-label">Reader Agreement</span><span class="ds-stat-note">Same response category from both readers (9,508 of 13,677)</span></div>
+        <div class="ds-stat"><span class="ds-stat-num">&le;45%</span><span class="ds-stat-label">Discordance</span><span class="ds-stat-note">In hard-to-measure cancers such as ovarian and pancreatic</span></div>
+        <div class="ds-stat"><span class="ds-stat-num">23</span><span class="ds-stat-label">Opposite Verdicts</span><span class="ds-stat-note">Patients read as a complete response by one reader and progressive disease by the other</span></div>
+        <div class="ds-stat"><span class="ds-stat-num">2.5&times;</span><span class="ds-stat-label">Trial Size</span><span class="ds-stat-note">Patients needed when each reader misclassifies about 18% of cases</span></div>
+        <div class="ds-stat"><span class="ds-stat-num">90%</span><span class="ds-stat-label">Of Solid Tumors</span><span class="ds-stat-note">Can be assessed with CT, the consistent method the program builds on</span></div>
+      </div>
+      <p class="ds-note fade-in">Reader data: FDA pooled analysis of registration trials (Khozin et al., 2017, unpublished). Trial-size estimate: two-category misclassification model (Bross, 1954).</p>
+    </div>
+  </section>
+
+  <!-- The ruler -->
+  <section class="section section-gray" id="ruler">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="overline">How RECIST Works</span>
+        <h2>A Ruler Against a Shadow</h2>
+        <p>A radiologist picks up to five target lesions, two per organ, and measures each along its longest diameter. The diameters are summed, and the change in that sum sorts every patient into one of four boxes.</p>
+      </div>
+
+      <div class="ar-read fade-in">
+        <figure class="ar-fig ar-read-fig" id="arRead">
+          <figcaption class="ar-fig-head"><span class="ar-fig-tag">Figure 1</span>Read a scan. Drag to change the sum of diameters.</figcaption>
+          <div class="ar-read-stage">
+            <svg class="ar-read-svg" viewBox="0 0 320 240" aria-hidden="true">
+              <ellipse class="ar-read-body" cx="160" cy="120" rx="148" ry="108"/>
+              <circle class="ar-read-base" cx="160" cy="118" r="56"/>
+              <path class="ar-read-lesion" d="M160 62c30 0 58 22 56 56-2 32-26 58-58 56-30-2-54-26-54-58 0-30 26-54 56-54z"/>
+              <g class="ar-read-cal"><line x1="104" y1="118" x2="216" y2="118"/><line class="ar-cal-end" x1="104" y1="110" x2="104" y2="126"/><line class="ar-cal-end ar-cal-end-r" x1="216" y1="110" x2="216" y2="126"/></g>
+              <text class="ar-read-baselabel" x="160" y="48">baseline</text>
+            </svg>
+            <div class="ar-read-out" aria-live="polite">
+              <span class="ar-read-pct">0%</span>
+              <span class="ar-read-cat" data-cat="SD">Stable disease</span>
+              <span class="ar-read-help">Change from the baseline sum of diameters</span>
+            </div>
+          </div>
+          <div class="ar-scale" aria-hidden="true">
+            <span class="ar-zone ar-zone-cr"></span><span class="ar-zone ar-zone-pr">Partial response</span><span class="ar-zone ar-zone-sd">Stable disease</span><span class="ar-zone ar-zone-pd">Progressive</span>
+            <span class="ar-scale-mark"></span>
+          </div>
+          <div class="ar-ticks" aria-hidden="true"><span style="left:0%">&minus;100%</span><span style="left:43.75%">&minus;30%</span><span style="left:62.5%">0</span><span style="left:75%">+20%</span><span style="left:100%">+60%</span></div>
+          <label class="ar-range"><span class="visually-hidden">Change in sum of diameters</span><input type="range" min="-100" max="60" step="1" value="0"></label>
+          <p class="ar-fig-note">Objective response rate, the endpoint behind many accelerated approvals, is the share of patients read as complete or partial response. The figure treats baseline as the smallest sum and leaves out the 5&nbsp;mm rule and new lesions. <cite>Eisenhauer et al., Eur J Cancer 2009 (RECIST 1.1)</cite></p>
+        </figure>
+
+        <div class="ar-rules">
+          <h3 class="ds-subhead pg-subhead">Four Boxes</h3>
+          <ul class="ar-rule-list">
+            <li class="ar-cat-cr"><b>Complete response</b><span>All target lesions disappear.</span></li>
+            <li class="ar-cat-pr"><b>Partial response</b><span>The sum of diameters falls by 30% or more from baseline.</span></li>
+            <li class="ar-cat-sd"><b>Stable disease</b><span>Anything between the two thresholds.</span></li>
+            <li class="ar-cat-pd"><b>Progressive disease</b><span>The sum grows 20% or more from its smallest value, and by at least 5&nbsp;mm, or a new lesion appears.</span></li>
+          </ul>
+          <p class="ar-aside">RECIST evaluates drugs in trials; it is not how most patients are managed in routine care. Dr. Lawrence Schwartz, who co-leads this program, is an author of RECIST 1.1.</p>
+        </div>
+      </div>
+
+      <h3 class="ds-subhead pg-subhead fade-in">Fifty Years of the Ruler</h3>
+      <div class="ar-history fade-in">
+        <div class="ar-history-track" role="tablist" aria-label="History of tumor response criteria" data-tabs>
+          <button type="button" role="tab" id="hx-t1" aria-controls="hx-1" aria-selected="false"><span>1976</span>Warning</button>
+          <button type="button" role="tab" id="hx-t2" aria-controls="hx-2" aria-selected="false"><span>1981</span>WHO</button>
+          <button type="button" role="tab" id="hx-t3" aria-controls="hx-3" aria-selected="false"><span>2000</span>RECIST</button>
+          <button type="button" role="tab" id="hx-t4" aria-controls="hx-4" aria-selected="true"><span>2009</span>RECIST 1.1</button>
+          <button type="button" role="tab" id="hx-t5" aria-controls="hx-5" aria-selected="false"><span>2017</span>iRECIST</button>
+          <button type="button" role="tab" id="hx-t6" aria-controls="hx-6" aria-selected="false"><span>2017</span>FDA</button>
+          <button type="button" role="tab" id="hx-t7" aria-controls="hx-7" aria-selected="false"><span>Now</span>Volumetric</button>
+        </div>
+        <div class="ar-history-panels">
+          <div role="tabpanel" id="hx-1" aria-labelledby="hx-t1"><h4>Sixteen Oncologists, Twelve Masses</h4><p>Experienced oncologists measured simulated tumors, some identical in size. Measurement error alone produced &ldquo;responses&rdquo; in 6.8&ndash;7.8% of comparisons at a 50% shrinkage criterion, and 19&ndash;25% at 25%. The authors told investigators to expect a 5&ndash;10% response rate from human error.</p><cite>Moertel &amp; Hanley, Cancer 1976</cite></div>
+          <div role="tabpanel" id="hx-2" aria-labelledby="hx-t2"><h4>Two Diameters</h4><p>World Health Organization criteria standardize response reporting using the product of two perpendicular diameters.</p><cite>Miller et al., Cancer 1981</cite></div>
+          <div role="tabpanel" id="hx-3" aria-labelledby="hx-t3"><h4>One Diameter</h4><p>An international collaboration moves to a single longest diameter: up to ten target lesions, summed and compared with baseline.</p><cite>Therasse et al., J Natl Cancer Inst 2000</cite></div>
+          <div role="tabpanel" id="hx-4" aria-labelledby="hx-t4"><h4>Five Lesions, and a Decision to Wait</h4><p>At most five target lesions, two per organ; progression also needs a 5&nbsp;mm absolute increase. The working group weighed volumetric and functional imaging and concluded there was not yet enough standardization or evidence to abandon the diameter.</p><cite>Eisenhauer et al., Eur J Cancer 2009</cite></div>
+          <div role="tabpanel" id="hx-5" aria-labelledby="hx-t5"><h4>Immunotherapy Breaks the Rules</h4><p>Pseudoprogression and delayed responses lead to a modified guideline for immunotherapy trials.</p><cite>Seymour et al., Lancet Oncol 2017</cite></div>
+          <div role="tabpanel" id="hx-6" aria-labelledby="hx-t6"><h4>13,677 Paired Reads</h4><p>Pooling a decade of registration trials, FDA analysts find that the investigator and a blinded central radiologist agree on the response category in 69.5% of cases.</p><cite>Khozin et al., FDA, 2017 (unpublished)</cite></div>
+          <div role="tabpanel" id="hx-7" aria-labelledby="hx-t7"><h4>A Replaceable Substrate</h4><p>Volumetric segmentation and imaging foundation models make continuous, machine-read tumor burden feasible in trials and in routine care. This is where autoRECIST and the Total Tumor Burden Index sit.</p><cite>Khozin, The Broken Instrument Beneath the Evidence, 2026</cite></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Two readers -->
+  <section class="section section-dark" id="readers">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="overline">Two Readers, One Scan</span>
+        <h2>Agreement in Seven Cases of Ten</h2>
+        <p>Many registration trials read every scan twice: by the site investigator and by a blinded radiologist at a central facility. FDA pooled a decade of these paired reads. Select a view, then any cell.</p>
+      </div>
+
+      <div class="ar-matrix fade-in" id="arMatrix">
+        <div class="ar-matrix-controls">
+          <div class="ds-seg ar-seg" role="group" aria-label="Highlight cells">
+            <button type="button" class="ds-seg-btn" data-view="agree" aria-pressed="true">Agreement</button>
+            <button type="button" class="ds-seg-btn" data-view="disagree" aria-pressed="false">Disagreement</button>
+            <button type="button" class="ds-seg-btn" data-view="opposite" aria-pressed="false">Opposite Verdicts</button>
+          </div>
+        </div>
+        <div class="ar-matrix-grid">
+          <div class="pg-table-wrap ar-matrix-wrap">
+            <table class="ar-mx" data-view="agree">
+              <caption class="visually-hidden">Response category from the site investigator (rows) and the independent radiologist (columns), 13,677 paired reads</caption>
+              <thead>
+                <tr><th scope="col" class="ar-mx-corner"><span>Investigator &darr;<br>Radiologist &rarr;</span></th><th scope="col">CR</th><th scope="col">PR</th><th scope="col">SD</th><th scope="col">PD</th><th scope="col">NE</th><th scope="col" class="ar-mx-tot">Total</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">CR</th><td data-r="CR" data-c="CR">305</td><td data-r="CR" data-c="PR">250</td><td data-r="CR" data-c="SD">116</td><td data-r="CR" data-c="PD">14</td><td data-r="CR" data-c="NE">25</td><td class="ar-mx-tot">710</td></tr>
+                <tr><th scope="row">PR</th><td data-r="PR" data-c="CR">240</td><td data-r="PR" data-c="PR">3,366</td><td data-r="PR" data-c="SD">908</td><td data-r="PR" data-c="PD">126</td><td data-r="PR" data-c="NE">33</td><td class="ar-mx-tot">4,673</td></tr>
+                <tr><th scope="row">SD</th><td data-r="SD" data-c="CR">64</td><td data-r="SD" data-c="PR">849</td><td data-r="SD" data-c="SD">3,522</td><td data-r="SD" data-c="PD">668</td><td data-r="SD" data-c="NE">74</td><td class="ar-mx-tot">5,177</td></tr>
+                <tr><th scope="row">PD</th><td data-r="PD" data-c="CR">9</td><td data-r="PD" data-c="PR">58</td><td data-r="PD" data-c="SD">507</td><td data-r="PD" data-c="PD">1,890</td><td data-r="PD" data-c="NE">134</td><td class="ar-mx-tot">2,598</td></tr>
+                <tr><th scope="row">NE</th><td data-r="NE" data-c="CR">1</td><td data-r="NE" data-c="PR">13</td><td data-r="NE" data-c="SD">31</td><td data-r="NE" data-c="PD">49</td><td data-r="NE" data-c="NE">425</td><td class="ar-mx-tot">519</td></tr>
+                <tr class="ar-mx-tot"><th scope="row">Total</th><td>619</td><td>4,536</td><td>5,084</td><td>2,747</td><td>691</td><td>13,677</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="ar-mx-detail" aria-live="polite">
+            <span class="ar-mx-kicker">Selected</span>
+            <p class="ar-mx-big"><span id="arMxN">9,508</span><small id="arMxPct">69.5% of all reads</small></p>
+            <p id="arMxText">Both readers chose the same response category: the five cells on the diagonal.</p>
+            <dl class="ar-mx-key">
+              <div><dt>CR</dt><dd>Complete response</dd></div>
+              <div><dt>PR</dt><dd>Partial response</dd></div>
+              <div><dt>SD</dt><dd>Stable disease</dd></div>
+              <div><dt>PD</dt><dd>Progressive disease</dd></div>
+              <div><dt>NE</dt><dd>Not evaluable</dd></div>
+            </dl>
+          </div>
+        </div>
+        <p class="ar-fig-note ar-fig-note-dark">FDA meta-analysis of studies submitted to the agency. Overall discordance across tumor types was about 30%, higher in ovarian and pancreatic cancers. In measurement terms this is a weighted kappa of roughly 0.30 to 0.55, between &ldquo;fair&rdquo; and &ldquo;moderate&rdquo;. <cite>Khozin et al., 2017, unpublished &middot; Landis &amp; Koch, Biometrics 1977</cite></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- The cost -->
+  <section class="section" id="cost">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="overline">What Disagreement Costs</span>
+        <h2>Noise Has a Direction</h2>
+        <p>Random disagreement does not cancel out. It shrinks observed effects, makes borderline patients flip between categories, and throws away most of what the scan contains. Three models, each adjustable.</p>
+      </div>
+
+      <div class="ar-lab fade-in">
+        <div class="ar-lab-tabs" role="tablist" aria-label="Consequences of reader disagreement" data-tabs>
+          <button type="button" role="tab" id="lab-t1" aria-controls="lab-1" aria-selected="true"><span>01</span>It Shrinks Real Effects</button>
+          <button type="button" role="tab" id="lab-t2" aria-controls="lab-2" aria-selected="false"><span>02</span>It Flips at the Cutoff</button>
+          <button type="button" role="tab" id="lab-t3" aria-controls="lab-3" aria-selected="false"><span>03</span>It Discards Information</button>
+        </div>
+
+        <div class="ar-lab-panel" role="tabpanel" id="lab-1" aria-labelledby="lab-t1">
+          <div class="ar-lab-grid">
+            <div class="ar-lab-text">
+              <h3>The Attenuation</h3>
+              <p>If each patient is misclassified with probability <i>m</i>, the observed difference between two arms is the true difference multiplied by (1&nbsp;&minus;&nbsp;2<i>m</i>). Sample size grows with the inverse square.</p>
+              <p>The bias points one way: toward the null. Some negative trials in solid-tumor oncology are trials of active drugs measured with an instrument that could not see them.</p>
+              <cite>Bross, Biometrics 1954 &middot; simplified two-category model</cite>
+            </div>
+            <figure class="ar-fig" id="arAtt">
+              <figcaption class="ar-fig-head"><span class="ar-fig-tag">Figure 2</span>How much of a real effect survives the measurement</figcaption>
+              <div class="ar-controls">
+                <label><span>Misclassification rate <i>m</i> <b data-out="m"></b></span><input type="range" name="m" min="0" max="40" step="0.1" value="18.4"></label>
+                <label><span>True difference in response rate <b data-out="delta"></b></span><input type="range" name="delta" min="5" max="40" step="1" value="20"></label>
+                <div class="ar-presets"><span>Presets</span><button type="button" class="ar-chip" data-preset="30">m = 30%</button><button type="button" class="ar-chip" data-preset="18.4">m &asymp; 18%</button><button type="button" class="ar-chip" data-preset="0">No error</button></div>
+              </div>
+              <div class="ar-att-bars" aria-hidden="true">
+                <div><span>True</span><i class="ar-att-true"></i></div>
+                <div><span>Observed</span><i class="ar-att-obs"></i></div>
+              </div>
+              <div class="ar-mini-stats" aria-live="polite">
+                <div><b data-out="obs"></b><span>Observed difference</span></div>
+                <div><b data-out="lost"></b><span>Of the real effect lost</span></div>
+                <div class="is-point"><b data-out="n"></b><span>Patients needed, if 200 would suffice with no error (<span data-out="mult"></span>)</span></div>
+              </div>
+              <p class="ar-fig-note">Read 30% disagreement as each patient&rsquo;s error rate and a 20-point advantage appears as 8 points. Read it as two independent readers, each wrong about 18% of the time, and the loss is closer to 37%, with about 2.5 times the patients.</p>
+            </figure>
+          </div>
+        </div>
+
+        <div class="ar-lab-panel" role="tabpanel" id="lab-2" aria-labelledby="lab-t2" hidden>
+          <div class="ar-lab-grid">
+            <div class="ar-lab-text">
+              <h3>Instability at the Cutoff</h3>
+              <p>Take a patient whose true tumor burden fell by 28%, two points short of a partial response. If readers vary by about ten percentage points, as the disagreement data suggest, the call is close to a coin toss.</p>
+              <p>Because response rate cuts sharply at &minus;30%, drugs that shrink many tumors a little are structurally disfavored against drugs that shrink a few tumors a lot.</p>
+              <cite>Khozin, The Broken Instrument Beneath the Evidence, 2026</cite>
+            </div>
+            <figure class="ar-fig" id="arCoin">
+              <figcaption class="ar-fig-head"><span class="ar-fig-tag">Figure 3</span>The same tumor, read many times</figcaption>
+              <div class="ar-controls">
+                <label><span>True change in tumor burden <b data-out="true"></b> &middot; <em data-out="truth"></em></span><input type="range" name="true" min="-60" max="40" step="1" value="-28"></label>
+                <label><span>Reader variation (standard deviation) <b data-out="sd"></b></span><input type="range" name="sd" min="2" max="20" step="1" value="10"></label>
+              </div>
+              <div class="ar-coin" aria-live="polite">
+                <div class="ar-coin-row ar-cat-pr" data-cat="PR"><span>Partial response</span><i><b></b></i><em></em></div>
+                <div class="ar-coin-row ar-cat-sd" data-cat="SD"><span>Stable disease</span><i><b></b></i><em></em></div>
+                <div class="ar-coin-row ar-cat-pd" data-cat="PD"><span>Progressive disease</span><i><b></b></i><em></em></div>
+              </div>
+              <p class="ar-fig-note">Share of reads in each category, assuming normally distributed reader error around the true change.</p>
+            </figure>
+          </div>
+        </div>
+
+        <div class="ar-lab-panel" role="tabpanel" id="lab-3" aria-labelledby="lab-t3" hidden>
+          <div class="ar-lab-grid">
+            <div class="ar-lab-text">
+              <h3>Four Boxes for a Continuous World</h3>
+              <p>The percent change in tumor burden can take any value. RECIST turns it into four boxes, and response rate collapses those into two: at most one bit of information per patient.</p>
+              <p>A drug that shrinks every tumor by a quarter, a sign of real activity, can post a response rate of zero.</p>
+              <cite>Karrison et al., J Natl Cancer Inst 2007 &middot; simulated patients</cite>
+            </div>
+            <figure class="ar-fig" id="arWf">
+              <figcaption class="ar-fig-head"><span class="ar-fig-tag">Figure 4</span>Three drugs, thirty patients each. Best change in tumor size.</figcaption>
+              <div class="ds-seg ar-seg ar-seg-light" role="group" aria-label="Choose a drug">
+                <button type="button" class="ds-seg-btn" data-drug="uniform" aria-pressed="true">Drug A</button>
+                <button type="button" class="ds-seg-btn" data-drug="deep" aria-pressed="false">Drug B</button>
+                <button type="button" class="ds-seg-btn" data-drug="none" aria-pressed="false">Drug C</button>
+              </div>
+              <div class="ar-wf"></div>
+              <div class="ar-mini-stats" aria-live="polite">
+                <div class="is-point"><b data-out="orr"></b><span>Objective response rate</span></div>
+                <div><b data-out="shrank"></b><span>Patients whose tumors shrank</span></div>
+                <div><b data-out="mean"></b><span>Mean change in tumor size</span></div>
+              </div>
+              <p class="ar-fig-note ar-wf-note"></p>
+            </figure>
+          </div>
+        </div>
+      </div>
+
+      <div class="ar-surrogate fade-in">
+        <div class="ar-surrogate-text">
+          <span class="overline">The Surrogate Question</span>
+          <h3>&ldquo;Who Has Validated ORR as a Surrogate?&rdquo;</h3>
+          <p>Across 14 FDA trials in advanced lung cancer, response tracked progression-free survival closely. Neither tracked overall survival.</p>
+          <cite>Blumenthal et al., J Clin Oncol 2015 &middot; 12,567 patients</cite>
+        </div>
+        <div class="ar-r2" role="img" aria-label="Trial-level R squared: response versus progression-free survival 0.89; response versus overall survival 0.09; progression-free versus overall survival 0.08">
+          <div><span>ORR vs PFS</span><i style="--v:.89"></i><b>0.89</b></div>
+          <div><span>ORR vs OS</span><i style="--v:.09"></i><b>0.09</b></div>
+          <div><span>PFS vs OS</span><i style="--v:.08"></i><b>0.08</b></div>
+          <p>Trial-level R&sup2;</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Algorithms -->
+  <section class="section section-gray" id="machines">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="overline">From Reader to Algorithm</span>
+        <h2>Read the Same Scan a Hundred Times</h2>
+        <p>Run one CT through a measurement algorithm a thousand times and it returns the same number a thousand times. Give it to human readers and the verdict depends on who reads it. Press read and watch.</p>
+      </div>
+
+      <figure class="ar-fig ar-reread fade-in" id="arReread">
+        <figcaption class="ar-fig-head"><span class="ar-fig-tag">Figure 5</span>One tumor that truly shrank 28%, re-read by humans and by an algorithm</figcaption>
+        <div class="ar-reread-plot">
+          <div class="ar-rr-axis" aria-hidden="true">
+            <span class="ar-rr-zone ar-zone-pr" style="left:0;width:30%"></span><span class="ar-rr-zone ar-zone-sd" style="left:30%;width:50%"></span><span class="ar-rr-zone ar-zone-pd" style="left:80%;width:20%"></span>
+            <span class="ar-rr-tick" style="left:30%">&minus;30%</span><span class="ar-rr-tick" style="left:80%">+20%</span><span class="ar-rr-tick ar-rr-truth" style="left:32%">truth</span>
+          </div>
+          <div class="ar-rr-row" data-row="human"><span class="ar-rr-label">Human readers<small>&plusmn;10 points</small></span><div class="ar-rr-strip"></div><span class="ar-rr-count" aria-live="polite"></span></div>
+          <div class="ar-rr-row" data-row="algo"><span class="ar-rr-label">Algorithm<small>deterministic</small></span><div class="ar-rr-strip"></div><span class="ar-rr-count" aria-live="polite"></span></div>
+        </div>
+        <div class="ar-reread-actions">
+          <button type="button" class="btn btn-primary" id="arReadBtn">Read 25 Times <span class="arrow">&rarr;</span></button>
+          <button type="button" class="btn btn-secondary" id="arResetBtn">Reset</button>
+        </div>
+        <p class="ar-fig-note">Simulation for illustration. Human reads drawn from a normal distribution around the true change; the algorithm returns one value on every run. Reproducible is not the same as correct, which is why automated reads must be validated against outcomes.</p>
+      </figure>
+
+      <div class="ar-pipeline fade-in">
+        <h3 class="ds-subhead pg-subhead">What Automating RECIST Requires</h3>
+        <ol class="ar-steps">
+          <li><span class="ar-step-n">01</span><h4>Detect</h4><p>Find every lesion on every slice, including the small ones readers miss.</p></li>
+          <li><span class="ar-step-n">02</span><h4>Segment</h4><p>Draw each lesion&rsquo;s boundary in three dimensions, the same way every time.</p></li>
+          <li><span class="ar-step-n">03</span><h4>Measure</h4><p>Derive the RECIST diameters, and the full volume, from the same contour.</p></li>
+          <li><span class="ar-step-n">04</span><h4>Classify</h4><p>Apply the RECIST 1.1 rules across time points to assign a response category.</p></li>
+          <li><span class="ar-step-n">05</span><h4>Validate</h4><p>Compare against readers and, above all, against patient outcomes in trial data.</p></li>
+        </ol>
+      </div>
+
+      <div class="ar-trio fade-in">
+        <div><span class="pg-path-who">Algorithm</span><p>Identical output on every run. Perfectly reproducible, which is not the same as correct.</p></div>
+        <div><span class="pg-path-who">Generative AI</span><p>A distribution of reports. Reliability can be measured run by run.</p></div>
+        <div><span class="pg-path-who">Radiologists</span><p>About 30% disagreement on the category that decides whether a drug stays in development.</p></div>
+      </div>
+      <p class="ds-note fade-in">Machines and readers should report reliability on the same scales: kappa for categories, intraclass correlation for continuous measures. <cite>Khozin, A Thousand Runs, 2026</cite></p>
+    </div>
+  </section>
+
+  <!-- Evidence -->
+  <section class="section" id="evidence">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="overline">Published Evidence &middot; Medical Physics, 2025</span>
+        <h2>Teaching a Model to Find Lesions</h2>
+        <p>Columbia investigators and three Project Data Sphere co-authors trained ScaleNAS, an AI model, on lesions across organs, then tested it on the liver, a common site of metastatic disease and one of the hardest to read.</p>
+      </div>
+
+      <div class="ar-evidence fade-in">
+        <figure class="ar-fig" id="arEvid">
+          <figcaption class="ar-fig-head"><span class="ar-fig-tag">Figure 6</span>ScaleNAS and radiologists on liver lesions</figcaption>
+          <div class="ds-seg ar-seg ar-seg-light" role="group" aria-label="Choose a test set">
+            <button type="button" class="ds-seg-btn" data-set="internal" aria-pressed="true">Internal Test</button>
+            <button type="button" class="ds-seg-btn" data-set="external" aria-pressed="false">External Test</button>
+          </div>
+          <p class="ar-ev-set" aria-live="polite"></p>
+          <div class="ar-ev-chart">
+            <div class="ar-ev-group" data-metric="sens"><h4>Detection sensitivity</h4>
+              <div class="ar-ev-bar is-ai"><span>ScaleNAS</span><i><b></b></i><em></em></div>
+              <div class="ar-ev-bar is-rad"><span>Radiologists</span><i><b></b></i><em></em></div>
+            </div>
+            <div class="ar-ev-group" data-metric="dice"><h4>Segmentation overlap (Dice)</h4>
+              <div class="ar-ev-bar is-ai"><span>ScaleNAS</span><i><b></b></i><em></em></div>
+              <div class="ar-ev-bar is-rad"><span>Radiologists</span><i><b></b></i><em></em></div>
+            </div>
+          </div>
+          <p class="ar-fig-note">Radiologist values are the mean of human readers against a consensus reference standard. <cite>Ma et al., Med Phys 2025 &middot; <a href="https://doi.org/10.1002/mp.17504" target="_blank" rel="noopener">doi:10.1002/mp.17504</a></cite></p>
+        </figure>
+        <div class="ar-ev-text">
+          <h3 class="ds-subhead">What the Study Found</h3>
+          <ul class="feature-list">
+            <li>Training data combined 5,011 patients scanned at Columbia from 2010 to 2020 with two metastatic colorectal cancer trials, PRIME (1,183 patients) and an Amgen study (463).</li>
+            <li>In the internal test, the model detected more liver lesions than the average radiologist, 71.4% versus 53.5%, with slightly lower segmentation overlap (70.2% versus 73.9%).</li>
+            <li>On an external public dataset, radiologists did better on both measures.</li>
+            <li>Both improved when sub-centimeter lesions, below RECIST&rsquo;s measurable size, were excluded.</li>
+          </ul>
+          <p class="ar-honest"><b>Our reading.</b> The model does not yet surpass radiologists. It is fast and consistent, and, as the authors note, useful for providing initial contours that a radiologist can confirm. Future work extends it to lung and lymph node lesions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TTBI -->
+  <section class="section section-dark" id="ttbi">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="overline">Beyond RECIST &middot; With SAS Institute</span>
+        <h2>From Four Boxes to One Continuous Measure</h2>
+        <p>autoRECIST makes today&rsquo;s rules reproducible. The Total Tumor Burden Index proposes the next ones: the volume of all disease, measured by machine, the same way in a trial and in the clinic.</p>
+      </div>
+      <div class="ar-two fade-in">
+        <div class="ar-two-card"><span class="pg-path-who">Response &middot; Automated</span><h3>autoRECIST</h3><p>Applies AI to the RECIST 1.1 workflow, producing reproducible, auditable response classifications at scale, compatible with how trials are read today.</p></div>
+        <div class="ar-two-card"><span class="pg-path-who">Burden &middot; Continuous</span><h3>Total Tumor Burden Index</h3><p>A volumetric, three-dimensional deep learning model that measures whole-body tumor burden from routine CT, built with SAS on de-identified PDS imaging.</p></div>
+      </div>
+      <div class="pg-table-wrap ar-compare fade-in">
+        <table>
+          <caption class="visually-hidden">RECIST compared with the Total Tumor Burden Index</caption>
+          <thead><tr><th scope="col"><span class="visually-hidden">Property</span></th><th scope="col">RECIST 1.1</th><th scope="col" class="is-point">Total Tumor Burden Index</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><span>01</span>Geometry</th><td>Longest diameter of up to five lesions</td><td class="is-point">Volume of all disease</td></tr>
+            <tr><th scope="row"><span>02</span>Scale</th><td>Four categories, then a binary</td><td class="is-point">Continuous, with no thresholds to straddle</td></tr>
+            <tr><th scope="row"><span>03</span>Reader</th><td>Human, about 30% disagreement</td><td class="is-point">Machine-generated, reproducible across sites and re-reads</td></tr>
+            <tr><th scope="row"><span>04</span>Setting</th><td>Trials only</td><td class="is-point">The same variable in trials and routine care</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ar-fig-note ar-fig-note-dark fade-in">The regulatory path will take time: prospective comparison with RECIST, integration across imaging systems, and agreement on validation. None of these barriers is technical.</p>
+      <div class="fade-in" style="margin-top:var(--space-8)"><a href="ttbi.html" class="btn btn-primary">Explore the Total Tumor Burden Index <span class="arrow">&rarr;</span></a></div>
+    </div>
+  </section>
+
+  <!-- Timeline -->
+  <section class="section" id="milestones">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="overline">Timeline</span>
+        <h2>From a Warning to a Replacement</h2>
+      </div>
+      <ol class="pg-milestones fade-in">
+        <li><time>1976</time><div><span class="pg-ms-cat">Evidence</span><p><strong>Moertel and Hanley</strong> show that measurement error alone can produce &ldquo;responses&rdquo; in advanced cancer trials.</p></div></li>
+        <li><time>2009</time><div><span class="pg-ms-cat">Standard</span><p><strong>RECIST 1.1 is published</strong>, with Dr. Schwartz among its authors; volumetric measurement is deferred for lack of standardization.</p></div></li>
+        <li class="is-landmark"><time>2017</time><div><span class="pg-ms-cat">Regulatory</span><p><strong>FDA pools 13,677 paired reads</strong> from registration trials and finds 69.5% agreement between readers.</p></div></li>
+        <li><time>2017</time><div><span class="pg-ms-cat">Program</span><p><strong>Images and Algorithms begins</strong> at Project Data Sphere, pairing closed-access trial imaging with outcomes.</p></div></li>
+        <li><time>Nov 2019</time><div><span class="pg-ms-cat">Convening</span><p><strong>FDA&ndash;PDS Symposium VIII, AI in Tumor Imaging</strong>, at Stanford University, on machine learning for CT-based tumor measurement.</p></div></li>
+        <li><time>2022</time><div><span class="pg-ms-cat">Regulatory</span><p><strong>FDA renews its Public-Private Partnership</strong> with Project Data Sphere, naming autoRECIST among its priorities.</p></div></li>
+        <li class="is-landmark"><time>Feb 2025</time><div><span class="pg-ms-cat">Publication</span><p><strong>ScaleNAS study published</strong> in <em>Medical Physics</em>, with three PDS co-authors.</p></div></li>
+        <li class="is-landmark"><time>2025</time><div><span class="pg-ms-cat">Regulatory</span><p><strong>Preliminary autoRECIST results</strong> presented at FDA Research Grand Rounds.</p></div></li>
+        <li><time>2025</time><div><span class="pg-ms-cat">Convening</span><p><strong>autoRECIST and TTBI demonstrated</strong> at the CEO Roundtable on Cancer Annual Meeting, with SAS.</p></div></li>
+        <li><time>2026</time><div><span class="pg-ms-cat">Publication</span><p><strong>&ldquo;Real-World Imaging Data: Opportunities and Challenges&rdquo;</strong> in <em>JMIR Medical Informatics</em>, with Dr. Khozin representing PDS.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- People -->
+  <section class="section section-gray" id="people">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="overline">Investigators and Partners</span>
+        <h2>The Team Behind the Measurement</h2>
+      </div>
+      <ul class="pg-people fade-in">
+        <li><h4>Dr. Lawrence H. Schwartz</h4><span>Columbia University Irving Medical Center</span><p>Program co-lead; author of RECIST 1.1.</p></li>
+        <li><h4>Dr. Binsheng Zhao</h4><span>Columbia University Irving Medical Center</span><p>Program co-lead; senior author of the ScaleNAS study.</p></li>
+        <li><h4>Dr. Sean Khozin</h4><span>CEO Roundtable on Cancer and Project Data Sphere</span><p>With FDA colleagues, pooled the 13,677 paired reads while at the agency.</p></li>
+        <li><h4>Ravikumar Komandur, Dr. Jon McDunn, and Asba Tasneem</h4><span>Project Data Sphere</span><p>Co-authors of the ScaleNAS study.</p></li>
+        <li><h4>Dr. Richard K. Do</h4><span>Memorial Sloan Kettering Cancer Center</span><p>Co-author, ScaleNAS study.</p></li>
+        <li><h4>Gail Stephens and Ella Pavlechko</h4><span>SAS Institute</span><p>Presented the autoRECIST and TTBI demonstration at the 2025 Annual Meeting.</p></li>
+      </ul>
+      <div class="pg-partner-cols fade-in">
+        <div><h3 class="ds-subhead">Regulatory</h3><ul class="feature-list"><li>U.S. Food and Drug Administration, through the FDA&ndash;PDS Public-Private Partnership and joint symposia</li></ul></div>
+        <div><h3 class="ds-subhead">Industry and Technology</h3><ul class="feature-list"><li>Johnson &amp; Johnson, Merck, and Amgen, program supporters</li><li>SAS Institute, platform host and TTBI co-developer</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- References -->
+  <section class="section" id="references">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="overline">Sources</span>
+        <h2>References</h2>
+      </div>
+      <ol class="pg-refs fade-in">
+        <li><span class="ds-pub-year">1976</span><p>Moertel CG, Hanley JA. The effect of measuring error on the results of therapeutic trials in advanced cancer. <em>Cancer</em> 1976;38(1):388&ndash;394. <a href="https://doi.org/10.1002/1097-0142(197607)38:1%3C388::aid-cncr2820380156%3E3.0.co;2-a" target="_blank" rel="noopener">doi</a></p></li>
+        <li><span class="ds-pub-year">2009</span><p>Eisenhauer EA, Therasse P, Bogaerts J, Schwartz LH, et al. New response evaluation criteria in solid tumours: revised RECIST guideline (version 1.1). <em>Eur J Cancer</em> 2009;45(2):228&ndash;247. <a href="https://doi.org/10.1016/j.ejca.2008.10.026" target="_blank" rel="noopener">doi</a></p></li>
+        <li><span class="ds-pub-year">2015</span><p>Blumenthal GM, Karuri SW, Zhang H, et al. Overall response rate, progression-free survival, and overall survival with targeted and standard therapies in advanced non-small-cell lung cancer. <em>J Clin Oncol</em> 2015;33(9):1008&ndash;1014. <a href="https://doi.org/10.1200/JCO.2014.59.0489" target="_blank" rel="noopener">doi</a></p></li>
+        <li><span class="ds-pub-year">2017</span><p>Khozin S, et al. Inter-reader response classification in registration trials submitted to the FDA. Unpublished analysis, 2017.</p></li>
+        <li><span class="ds-pub-year">2019</span><p>Griffith SD, &hellip; Khozin S, &hellip; Miksad RA. Generating real-world tumor burden endpoints from electronic health record data. <em>Adv Ther</em> 2019. <a href="https://doi.org/10.1007/s12325-019-00970-1" target="_blank" rel="noopener">doi</a></p></li>
+        <li><span class="ds-pub-year">2025</span><p>Ma J, Yang H, Chou Y, et al. Generalizability of lesion detection and segmentation when ScaleNAS is trained on a large multi-organ dataset and validated in the liver. <em>Med Phys</em> 2025. <a href="https://doi.org/10.1002/mp.17504" target="_blank" rel="noopener">doi</a></p></li>
+        <li><span class="ds-pub-year">2026</span><p>Wu, de Araujo, Khozin, et al. Real-World Imaging Data: Opportunities and Challenges. <em>JMIR Med Inform</em> 2026. <a href="https://doi.org/10.2196/88202" target="_blank" rel="noopener">doi</a></p></li>
+        <li><span class="ds-pub-year">2026</span><p>Khozin S. The Broken Instrument Beneath the Evidence. PhyusionBio, 2026. <a href="https://www.insights.phyusionbio.com/p/the-broken-instrument-beneath-the" target="_blank" rel="noopener">Essay</a> &middot; <a href="https://www.seankhozin.com/topology/#broken-instrument" target="_blank" rel="noopener">interactive version</a></p></li>
+      </ol>
+      <p class="ds-note fade-in">Figures 2 to 4 are adapted from the interactive essay above. Figure 5 is a simulation for illustration.</p>
+    </div>
+  </section>
+
+  <!-- Related programs -->
+  <section class="section section-sm section-gray" id="related">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="overline">More Programs</span>
+        <h2>Related Work</h2>
+      </div>
+      <div class="pg-related fade-in">
+        <a href="project-data-sphere.html" class="pg-rel"><span class="pg-path-who">Platform</span><h3>Project Data Sphere</h3><p>Open access to 252+ de-identified oncology trials.</p><span class="card-link">Explore <span class="arrow">&rarr;</span></span></a>
+        <a href="iraes.html" class="pg-rel"><span class="pg-path-who">Immunotherapy Safety</span><h3>Immune-Related Adverse Events</h3><p>42 consensus definitions, a new ICD-10-CM code, and AI detection.</p><span class="card-link">Explore the program <span class="arrow">&rarr;</span></span></a>
+        <a href="ttbi.html" class="pg-rel"><span class="pg-path-who">Volumetric Analysis</span><h3>Total Tumor Burden Index</h3><p>A continuous, three-dimensional measure of all disease.</p><span class="card-link">Explore the program <span class="arrow">&rarr;</span></span></a>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="container">
+      <h2>Help Replace the Ruler</h2>
+      <p>Sponsors, imaging groups, and regulators can contribute trial imaging, validation studies, and expertise to autoRECIST and the Total Tumor Burden Index.</p>
+      <div class="cta-buttons">
+        <a href="contact.html" class="btn btn-primary btn-lg">Get Involved <span class="arrow">&rarr;</span></a>
+        <a href="donate.html" class="btn btn-secondary btn-lg">Support the Program</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a href="index.html" class="footer-logo">
+            <span class="name">CEO Roundtable on Cancer</span>
+          </a>
+          <p>Making continual progress toward the elimination of cancer as a personal disease and public health problem since 2001.</p>
+          <p class="footer-address">1204 Village Market Place, Suite 288<br>Morrisville, NC 27560<br>(919) 531-3123</p>
+        </div>
+        <div class="footer-col">
+          <h4>Organization</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="about.html#leadership">Leadership</a></li>
+            <li><a href="members.html">Members</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="donate.html">Donate</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Initiatives</h4>
+          <ul>
+            <li><a href="gold-standard.html">Gold Standard</a></li>
+            <li><a href="project-data-sphere.html">Project Data Sphere</a></li>
+            <li><a href="autorecist.html">autoRECIST</a></li>
+            <li><a href="ttbi.html">TTBI</a></li>
+            <li><a href="iraes.html">irAEs</a></li>
+            <li><a href="start-clauses.html">START Clauses</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="news.html">News &amp; Press</a></li>
+            <li><a href="https://www.linkedin.com/company/ceoroundtableoncancer" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://x.com/ceocancerfight" target="_blank" rel="noopener">X (Twitter)</a></li>
+            <li><a href="https://www.youtube.com/@PrecisionSignals" target="_blank" rel="noopener">YouTube</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 CEO Roundtable on Cancer. All rights reserved. 501(c)(3) Nonprofit Organization.</span>
+        <div class="footer-social">
+          <a href="https://www.linkedin.com/company/ceoroundtableoncancer" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
+          <a href="https://x.com/ceocancerfight" target="_blank" rel="noopener" aria-label="X">X</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/program.js"></script>
+  <script src="js/autorecist.js"></script>
+</body>
+</html>

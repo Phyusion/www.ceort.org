@@ -71,6 +71,9 @@
   <section class="ds-hero">
     <div class="ds-hero-media" aria-hidden="true"><canvas class="ds-hero-sphere" data-sphere="dark"></canvas></div>
     <div class="container ds-hero-inner">
+      <nav class="pg-crumbs" aria-label="Breadcrumb">
+        <a href="index.html">Home</a><span aria-hidden="true">/</span><a href="initiatives.html">Initiatives</a><span aria-hidden="true">/</span><span aria-current="page">Project Data Sphere</span>
+      </nav>
       <div class="ds-hero-badge">
         <img src="images/pds-logo.png" alt="Project Data Sphere">
       </div>
@@ -94,6 +97,8 @@
         <li><a href="#data">The Data</a></li>
         <li><a href="#history">History</a></li>
         <li><a href="#programs">Programs</a></li>
+        <li><a href="#dream">DREAM Challenge</a></li>
+        <li><a href="#controls">Trial Design</a></li>
         <li><a href="#impact">Impact</a></li>
         <li><a href="#publications">Publications</a></li>
         <li><a href="#partners">Partners</a></li>
@@ -341,33 +346,33 @@
         <article class="ds-program" data-cat="safety">
           <div class="ds-program-media" style="background-image:url('images/irae.png')" aria-hidden="true"></div>
           <div class="ds-program-head">
-            <span class="ds-program-when">2019 Onward</span>
+            <span class="ds-program-when">2017 Onward</span>
             <h3>Immune-Related Adverse Events</h3>
             <p>Led by Kerry Reynolds, MD, of Massachusetts General Hospital, the program sets shared standards for the immune-related side effects of checkpoint inhibitors.</p>
           </div>
           <button type="button" class="ds-program-toggle" aria-expanded="false">Details <span aria-hidden="true">+</span></button>
           <div class="ds-program-body" hidden>
             <ul class="feature-list">
-              <li>Consensus definitions in the <em>Journal for ImmunoTherapy of Cancer</em>: neurologic (2021), dermatologic (2024), endocrine (2025), and ophthalmic (2025)</li>
-              <li>Contributed to four new ICD-10-CM codes for irAEs, effective October 1, 2024</li>
+              <li>Consensus definitions in the <em>Journal for ImmunoTherapy of Cancer</em>: neurologic (2021), dermatologic (2024), ophthalmic (2025), and endocrine (2025)</li>
+              <li>Contributed to the new ICD-10-CM subcategory T45.A for immune checkpoint inhibitor adverse effects, effective October 1, 2024</li>
               <li>Standardised MedDRA Query terms approved in 2023; the program&rsquo;s work informed 2022 FDA guidance</li>
-              <li>ASPIRE, a patient advocacy and faculty initiative, launched in 2024; STORIES is an ASCO Community of Practice</li>
+              <li>ASPIRE, a clinician and scientist consortium launched in 2024, is now an ASCO Community of Practice; STORIES is its patient advocacy counterpart</li>
             </ul>
-            <a href="initiatives.html#iraes" class="card-link">Full program history <span class="arrow">&rarr;</span></a>
+            <a href="iraes.html" class="card-link">Explore the program <span class="arrow">&rarr;</span></a>
           </div>
         </article>
 
         <article class="ds-program" data-cat="imaging">
           <div class="ds-program-media" style="background-image:url('images/autorecist.png')" aria-hidden="true"></div>
           <div class="ds-program-head">
-            <span class="ds-program-when">2019 Onward</span>
+            <span class="ds-program-when">2017 Onward</span>
             <h3>Images and Algorithms (autoRECIST)</h3>
             <p>Led by Lawrence Schwartz, MD, and Binsheng Zhao, DSc, this closed-access program pairs trial imaging with outcomes to automate tumor measurement.</p>
           </div>
           <button type="button" class="ds-program-toggle" aria-expanded="false">Details <span aria-hidden="true">+</span></button>
           <div class="ds-program-body" hidden>
             <p>Tumor response under RECIST depends on manual, linear measurements, and readers disagree in about 30 percent of cases. The program develops and validates automated measurement, and the work has been presented at FDA Research Grand Rounds.</p>
-            <a href="initiatives.html#autorecist" class="card-link">Learn more <span class="arrow">&rarr;</span></a>
+            <a href="autorecist.html" class="card-link">Explore the program <span class="arrow">&rarr;</span></a>
           </div>
         </article>
 
@@ -381,7 +386,7 @@
           <button type="button" class="ds-program-toggle" aria-expanded="false">Details <span aria-hidden="true">+</span></button>
           <div class="ds-program-body" hidden>
             <p>The plan uses de-identified PDS imaging for model development, followed by validation suitable for regulatory review. SAS describes the pipeline as specialized for medical images and auditable.</p>
-            <a href="initiatives.html#ttbi" class="card-link">Learn more <span class="arrow">&rarr;</span></a>
+            <a href="ttbi.html" class="card-link">Explore the program <span class="arrow">&rarr;</span></a>
           </div>
         </article>
 
@@ -406,7 +411,7 @@
         <article class="ds-program" data-cat="design">
           <div class="ds-program-media" style="background-image:url('images/pds/program-eca.jpg')" aria-hidden="true"></div>
           <div class="ds-program-head">
-            <span class="ds-program-when">2019 Onward</span>
+            <span class="ds-program-when">2017 Onward</span>
             <h3>External Control Arms</h3>
             <p>PDS comparator-arm data can serve as external or hybrid controls, reducing the number of patients who must be randomized to standard therapy.</p>
           </div>
@@ -469,6 +474,102 @@
     </div>
   </section>
 
+  <!-- DREAM Challenge case study -->
+  <section class="section section-gray" id="dream">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="overline">Case Study: Crowdsourced Science</span>
+        <h2>Four Comparator Arms, Fifty Models</h2>
+        <p>The Prostate Cancer DREAM Challenge released the comparator arms of four phase 3 trials in metastatic castration-resistant prostate cancer. Three were open for training. The survival outcomes of the fourth were hidden, so every model was scored on patients no team had seen.</p>
+      </div>
+
+      <figure class="ar-fig px-dream fade-in" id="pxDream">
+        <figcaption class="ar-fig-head"><span class="ar-fig-tag">Figure 1</span>Patients in the challenge, by trial and role</figcaption>
+        <div class="ds-seg ar-seg ar-seg-light px-stage" role="group" aria-label="Challenge stage">
+          <button type="button" data-s="0" aria-pressed="true">1. Train</button>
+          <button type="button" data-s="1" aria-pressed="false">2. Validate</button>
+          <button type="button" data-s="2" aria-pressed="false">3. Confirm</button>
+        </div>
+        <div class="px-dream-scroll"><svg class="px-dream-svg" id="pxDreamSvg" viewBox="0 0 960 262" role="img" aria-label="Dot grids for the ASCENT2, MAINSAIL, VENICE, ENTHUSE 33, and ENTHUSE M1 trials"></svg></div>
+        <p class="px-stage-read" id="pxStageRead" aria-live="polite"></p>
+        <p class="ar-fig-note">Each dot is four patients. Counts are from Guinney et al., <em>Lancet Oncology</em> 2017: 476 patients from ASCENT2, 526 from MAINSAIL, and 598 from VENICE for training; 470 from ENTHUSE 33 for blinded validation; and 266 from ENTHUSE M1 for further validation.</p>
+      </figure>
+
+      <div class="px-dream-grid fade-in">
+        <figure class="ar-fig px-score" id="pxScore">
+          <figcaption class="ar-fig-head"><span class="ar-fig-tag">Figure 2</span>How much better the winning model was</figcaption>
+          <div class="ds-seg ar-seg ar-seg-light" role="group" aria-label="Measure">
+            <button type="button" data-m="auc" aria-pressed="true">Discrimination</button>
+            <button type="button" data-m="hr" aria-pressed="false">Risk Separation</button>
+          </div>
+          <svg class="px-score-svg" id="pxScoreSvg" viewBox="0 0 560 250" role="img" aria-label="Comparison of the winning model and the reference model"></svg>
+          <p class="px-score-read" id="pxScoreRead"></p>
+          <p class="ar-fig-note">Discrimination is the integrated time-dependent area under the curve (iAUC), where 0.5 is chance and 1.0 is perfect. Risk separation is the hazard ratio for overall survival between the high-risk and low-risk groups each model defined in ENTHUSE 33, with 95% confidence intervals.</p>
+        </figure>
+        <div class="px-dream-facts">
+          <div class="px-fact"><b>549</b><span>Registrants</span></div>
+          <div class="px-fact"><b>58</b><span>Teams</span></div>
+          <div class="px-fact"><b>21</b><span>Countries</span></div>
+          <div class="px-fact"><b>50</b><span>Methods Evaluated</span></div>
+          <div class="px-fact"><b>150+</b><span>Clinical Variables Curated</span></div>
+          <p class="px-dream-find">The winning ensemble of penalized Cox models, from the Institute for Molecular Medicine Finland and the University of Turku, picked up interactions with immune, hepatic, and renal markers. Across all 50 methods, the challenge also surfaced aspartate aminotransferase as an under-reported prognostic marker.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- External and hybrid controls -->
+  <section class="section" id="controls">
+    <div class="container">
+      <div class="pg-overview fade-in">
+        <div>
+          <div class="section-header section-header-left">
+            <span class="overline">The Next Trial Design</span>
+            <h2>Fewer Patients on Standard Therapy</h2>
+            <p>Every completed trial leaves behind a comparator arm: patients who received the standard of care, with their outcomes fully recorded. Shared, those patients can help control a future trial, so that fewer new patients need to be randomized to the standard arm.</p>
+            <p>Borrowing carries a risk: patients from an earlier trial may differ in ways that bias the comparison. A hybrid design, developed by investigators at Dana-Farber, Harvard, and the University of Minnesota with PDS data, keeps a smaller randomized control arm alongside the external data, so the two can be checked against each other.</p>
+          </div>
+        </div>
+        <aside class="pg-gaps">
+          <h3>Three Ways to Control a Trial</h3>
+          <dl class="pg-outcomes">
+            <div><dt>Randomized</dt><dd>All controls enrolled and randomized. The strongest protection against bias, and the most patients on standard therapy.</dd></div>
+            <div><dt>Hybrid</dt><dd>A smaller randomized control arm, supplemented by external patients. Some protection retained, fewer patients on the control arm.</dd></div>
+            <div><dt>External</dt><dd>All controls from prior data. No one is randomized to standard therapy, and no randomized check on comparability.</dd></div>
+          </dl>
+        </aside>
+      </div>
+
+      <figure class="ar-fig px-hyb fade-in" id="pxHyb">
+        <figcaption class="ar-fig-head"><span class="ar-fig-tag">Figure 3</span>Who receives what, under each design</figcaption>
+        <div class="px-hyb-grid">
+          <div class="px-hyb-ctrl">
+            <div class="ds-seg ar-seg ar-seg-light" role="group" aria-label="Design">
+              <button type="button" data-d="rct" aria-pressed="false">Randomized</button>
+              <button type="button" data-d="hyb" aria-pressed="true">Hybrid</button>
+              <button type="button" data-d="eca" aria-pressed="false">External</button>
+            </div>
+            <div class="ar-controls">
+              <label for="pxN"><span>Patients enrolled <b id="pxNOut">300</b></span><input type="range" id="pxN" min="100" max="600" step="20" value="300"></label>
+              <label for="pxE"><span>External controls borrowed <b id="pxEOut">75</b> <em id="pxEHint">of 150 control patients</em></span><input type="range" id="pxE" min="0" max="150" step="5" value="75"></label>
+            </div>
+            <div class="ar-mini-stats px-hyb-stats">
+              <div><b id="pxExp">225</b><span>Receive the experimental therapy</span></div>
+              <div class="is-point"><b id="pxCtl">75</b><span>Randomized to standard therapy</span></div>
+              <div><b id="pxRatio">3:1</b><span>Randomization ratio</span></div>
+            </div>
+            <p class="px-hyb-read" id="pxHybRead"></p>
+          </div>
+          <div class="px-hyb-stage">
+            <svg class="px-hyb-svg" id="pxHybSvg" viewBox="0 0 440 400" role="img" aria-label="Dots for enrolled and external patients"></svg>
+            <div class="px-hyb-legend"><span><i class="px-k px-k-exp"></i>Experimental</span><span><i class="px-k px-k-ctl"></i>Randomized control</span><span><i class="px-k px-k-ext"></i>External control, from prior trials</span></div>
+          </div>
+        </div>
+        <p class="ar-fig-note">An illustration of the design idea, not a sample-size calculation. It holds the number of control patients fixed at half of enrollment and replaces enrolled controls with external ones; real hybrid designs adjust how much external data to use according to how well it matches the randomized controls (Ventz et al., <em>Nature Communications</em> 2022, using datasets in extensive-stage small cell lung cancer and glioblastoma).</p>
+      </figure>
+    </div>
+  </section>
+
   <!-- Impact / Key messages -->
   <section class="section section-gray" id="impact">
     <div class="container">
@@ -496,7 +597,7 @@
         </div>
         <div class="ds-acc-item">
           <button type="button" class="ds-acc-head" aria-expanded="false"><span class="ds-acc-num">05</span><span>From Data to Standards of Care</span></button>
-          <div class="ds-acc-body" hidden><p>Our irAE program produced consensus disease definitions published in the <em>Journal for ImmunoTherapy of Cancer</em> and contributed to four new ICD-10-CM codes effective October 2024.</p><span class="ds-evidence">JITC 2021 to 2025; PDS Briefing 2026</span></div>
+          <div class="ds-acc-body" hidden><p>Our irAE program produced consensus disease definitions published in the <em>Journal for ImmunoTherapy of Cancer</em> and contributed to the new ICD-10-CM subcategory T45.A, effective October 2024.</p><span class="ds-evidence">JITC 2021 to 2025; PDS Briefing 2026</span></div>
         </div>
         <div class="ds-acc-item">
           <button type="button" class="ds-acc-head" aria-expanded="false"><span class="ds-acc-num">06</span><span>A Trusted Regulatory Partner</span></button>
@@ -634,12 +735,12 @@
         <div class="footer-col">
           <h4>Initiatives</h4>
           <ul>
-            <li><a href="initiatives.html#gold-standard">Gold Standard</a></li>
+            <li><a href="gold-standard.html">Gold Standard</a></li>
             <li><a href="project-data-sphere.html">Project Data Sphere</a></li>
-            <li><a href="initiatives.html#autorecist">autoRECIST</a></li>
-            <li><a href="initiatives.html#ttbi">TTBI</a></li>
-            <li><a href="initiatives.html#iraes">irAEs</a></li>
-            <li><a href="initiatives.html#start-clauses">START Clauses</a></li>
+            <li><a href="autorecist.html">autoRECIST</a></li>
+            <li><a href="ttbi.html">TTBI</a></li>
+            <li><a href="iraes.html">irAEs</a></li>
+            <li><a href="start-clauses.html">START Clauses</a></li>
           </ul>
         </div>
         <div class="footer-col">
@@ -667,5 +768,6 @@
   <script src="data/pds-publications.js"></script>
   <script src="js/pds.js"></script>
   <script src="js/sphere.js"></script>
+  <script src="js/pds-figures.js"></script>
 </body>
 </html>
