@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Total Tumor Burden Index: Volumetric Tumor Measurement - CEO Roundtable on Cancer</title>
+  <meta name="description" content="RECIST measures one line across at most five tumors. The Total Tumor Burden Index, a Project Data Sphere program with SAS Institute, measures the volume of all disease from routine CT.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#1a1a2e">
+  <link rel="canonical" href="https://www.ceort.org/ttbi.html">
+  <link rel="icon" href="images/favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Total Tumor Burden Index: Measure All of It">
+  <meta property="og:description" content="A continuous, three-dimensional, machine-read measure of whole-body tumor burden, built on de-identified Project Data Sphere imaging with SAS Institute.">
+  <meta property="og:url" content="https://www.ceort.org/ttbi.html">
+  <meta property="og:image" content="https://www.ceort.org/images/ttbi.png">
+  <meta property="og:site_name" content="CEO Roundtable on Cancer">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Total Tumor Burden Index: Measure All of It">
+  <meta name="twitter:description" content="Reshape a lesion, follow disease across the whole body, and see why volume may make a better trial endpoint than a single diameter.">
+  <meta name="twitter:image" content="https://www.ceort.org/images/ttbi.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.ceort.org/" },
+      { "@type": "ListItem", "position": 2, "name": "Initiatives", "item": "https://www.ceort.org/initiatives.html" },
+      { "@type": "ListItem", "position": 3, "name": "Total Tumor Burden Index" }
+    ]
+  }
+  </script>
+</head>
+<body class="ds-page pg-page">
+
+  <!-- Header -->
+  <header class="site-header" id="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <img src="images/logo.png" alt="CEO Roundtable on Cancer" class="logo-img">
+      </a>
+      <nav class="nav-main" id="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="initiatives.html" class="active">Initiatives</a>
+        <a href="project-data-sphere.html">Data Sphere</a>
+        <a href="members.html">Members</a>
+        <a href="events.html">Events</a>
+        <a href="news.html">News</a>
+        <a href="members-only.html" class="nav-portal"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>Member Portal</a>
+        <span class="nav-actions">
+          <a href="donate.html" class="btn btn-gold btn-sm">Donate</a>
+          <a href="contact.html" class="btn btn-secondary btn-sm">Get Involved <span class="arrow">&rarr;</span></a>
+        </span>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+    <main id="main">
+
+  <!-- Hero -->
+  <section class="ds-hero pg-hero ar-hero tb-hero">
+    <div class="ds-hero-media" aria-hidden="true">
+      <canvas class="tb-orb" id="tbOrb"></canvas>
+    </div>
+    <div class="container ds-hero-inner">
+      <nav class="pg-crumbs" aria-label="Breadcrumb">
+        <a href="index.html">Home</a><span aria-hidden="true">/</span><a href="initiatives.html">Initiatives</a><span aria-hidden="true">/</span><span aria-current="page">Total Tumor Burden Index</span>
+      </nav>
+      <span class="overline">Project Data Sphere&reg; Images and Algorithms Program</span>
+      <h1>Total Tumor Burden Index</h1>
+      <p class="ds-hero-lead">RECIST draws one line across each of at most five tumors. The Total Tumor Burden Index measures the volume of all of them: one continuous, machine-read number for the whole body.</p>
+      <div class="ds-hero-buttons">
+        <a href="#volume" class="btn btn-primary">Measure a Lesion <span class="arrow">&rarr;</span></a>
+        <a href="#body" class="btn btn-secondary">See the Whole Body</a>
+      </div>
+      <div class="tb-hero-legend">
+        <span><i class="tb-key tb-key-line"></i>RECIST: one diameter</span>
+        <span><i class="tb-key tb-key-vol"></i>TTBI: every voxel, every lesion</span>
+      </div>
+      <div class="ds-sphere-rule" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <!-- In-page navigation -->
+  <nav class="ds-subnav" id="dsSubnav" aria-label="Total Tumor Burden Index sections">
+    <div class="container">
+      <ul>
+        <li><a href="#overview">Overview</a></li>
+        <li><a href="#volume">Line and Volume</a></li>
+        <li><a href="#body">The Whole Body</a></li>
+        <li><a href="#continuous">Continuous</a></li>
+        <li><a href="#evidence">Evidence</a></li>
+        <li><a href="#build">How It Works</a></li>
+        <li><a href="#milestones">Timeline</a></li>
+        <li><a href="#people">People</a></li>
+        <li><a href="#references">References</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Overview -->
+  <section class="section" id="overview">
+    <div class="container">
+      <div class="pg-overview fade-in">
+        <div>
+          <div class="section-header section-header-left">
+            <span class="overline">Executive Summary</span>
+            <h2>From a Line to a Volume</h2>
+            <p>Tumors grow in three dimensions, in many places at once. The instrument that decides whether a cancer drug works measures one dimension in a handful of places. With SAS Institute, we are building a deep learning model that measures whole-body tumor burden from the CT scans patients already receive.</p>
+            <p>autoRECIST makes today&rsquo;s rules reproducible. The Total Tumor Burden Index proposes the next ones: a continuous measure of all disease, computed the same way in a trial and in the clinic.</p>
+          </div>
+        </div>
+        <aside class="pg-gaps">
+          <h3>Program at a Glance</h3>
+          <dl class="pg-outcomes">
+            <div><dt>Goal</dt><dd>A volumetric, three-dimensional measure of whole-body tumor burden, as an alternative to one-dimensional RECIST measurement.</dd></div>
+            <div><dt>Input</dt><dd>Routine CT imaging, the method used to assess most solid tumors.</dd></div>
+            <div><dt>Data</dt><dd>De-identified Project Data Sphere imaging for model development.</dd></div>
+            <div><dt>Partner</dt><dd>SAS Institute, which hosts the PDS platform and co-develops the index on a pipeline built for medical images and auditable by design.</dd></div>
+            <div><dt>Path</dt><dd>Development, then validation suitable for regulatory review.</dd></div>
+            <div><dt>Status</dt><dd>Current program; demonstrated at the 2025 CEO Roundtable on Cancer Annual Meeting.</dd></div>
+          </dl>
+        </aside>
+      </div>
+
+      <div class="ds-stats fade-in">
+        <div class="ds-stat"><span class="ds-stat-num">5</span><span class="ds-stat-label">Target Lesions</span><span class="ds-stat-note">The most RECIST 1.1 measures, at most two per organ</span></div>
+        <div class="ds-stat"><span class="ds-stat-num">1</span><span class="ds-stat-label">Dimension</span><span class="ds-stat-note">The longest axial diameter of each target lesion</span></div>
+        <div class="ds-stat"><span class="ds-stat-num">&minus;66%</span><span class="ds-stat-label">Hidden Volume</span><span class="ds-stat-note">Volume lost when a sphere&rsquo;s diameter falls by RECIST&rsquo;s 30%</span></div>
+        <div class="ds-stat"><span class="ds-stat-num">&plusmn;13%</span><span class="ds-stat-label">Repeat-Scan Limits</span><span class="ds-stat-note">Computer-aided volume on same-day repeat CT, well inside a 66% change</span></div>
+        <div class="ds-stat"><span class="ds-stat-num">0.88</span><span class="ds-stat-label">Trial-Level R&sup2;</span><span class="ds-stat-note">AI volumetric PFS against overall survival in mesothelioma, versus 0.06 for diameters</span></div>
+        <div class="ds-stat"><span class="ds-stat-num">5 wk</span><span class="ds-stat-label">Earlier Signal</span><span class="ds-stat-note">Median lead time of volumetric over diameter-based progression in the same study</span></div>
+      </div>
+      <p class="ds-note fade-in">Sources: Eisenhauer et al., 2009 (RECIST 1.1); Zhao et al., Radiology 2009 (repeat-scan limits); Lipman et al., Lancet Oncol 2026 (ARTIMES, pleural mesothelioma). Volume figures assume a sphere.</p>
+    </div>
+  </section>
+
+  <!-- Line and volume -->
+  <section class="section section-gray" id="volume">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="overline">One Lesion, Two Measurements</span>
+        <h2>A Diameter Sees One Plane</h2>
+        <p>RECIST measures the longest diameter on the axial slice. A tumor that grows toward the head or feet, or shrinks front to back, can change its volume a great deal without moving that line. Shape the lesion and compare.</p>
+      </div>
+
+      <div class="tb-shape fade-in">
+        <figure class="ar-fig tb-shape-fig" id="tbShape">
+          <figcaption class="ar-fig-head"><span class="ar-fig-tag">Figure 1</span>A 30&nbsp;mm lesion, reshaped along three axes</figcaption>
+          <div class="tb-shape-grid">
+            <div class="tb-shape-view">
+              <canvas class="tb-ellipsoid" role="img" aria-label="Three-dimensional lesion with its axial diameter marked"></canvas>
+              <div class="tb-axis-key" aria-hidden="true"><span><i class="tb-key tb-key-base"></i>Baseline</span><span><i class="tb-key tb-key-line"></i>RECIST diameter</span><span><i class="tb-key tb-key-plane"></i>Axial plane</span></div>
+            </div>
+            <div>
+              <div class="ar-controls">
+                <label><span>Side to side <b data-out="x"></b></span><input type="range" name="x" min="-60" max="80" step="1" value="0"></label>
+                <label><span>Front to back <b data-out="y"></b></span><input type="range" name="y" min="-60" max="80" step="1" value="0"></label>
+                <label><span>Head to foot <b data-out="z"></b> <em>invisible to the axial diameter</em></span><input type="range" name="z" min="-60" max="80" step="1" value="80"></label>
+                <div class="ar-presets"><span>Presets</span>
+                  <button type="button" class="ar-chip" data-shape="0,0,80" aria-pressed="true">Grows lengthwise</button>
+                  <button type="button" class="ar-chip" data-shape="0,-50,-40" aria-pressed="false">Shrinks off-axis</button>
+                  <button type="button" class="ar-chip" data-shape="-30,-30,-30" aria-pressed="false">Uniform shrink</button>
+                </div>
+              </div>
+              <div class="ar-mini-stats tb-shape-stats" aria-live="polite">
+                <div><b data-out="dia"></b><span>Diameter change &middot; <em data-out="diaCat"></em></span></div>
+                <div class="is-point"><b data-out="vol"></b><span>Volume change &middot; <em data-out="volCat"></em></span></div>
+                <div><b data-out="cc"></b><span>Volume now</span></div>
+              </div>
+            </div>
+          </div>
+          <p class="ar-fig-note">Volume categories use the sphere-equivalent of RECIST&rsquo;s thresholds (&minus;65.7% and +72.8%) only for comparison. The index&rsquo;s own thresholds, and how they relate to survival, are what validation has to establish.</p>
+        </figure>
+
+        <div class="tb-cube">
+          <h3 class="ds-subhead">The Cube Law</h3>
+          <p>Volume grows with the cube of diameter. A 30% shrinkage in diameter, RECIST&rsquo;s partial response, is a 66% loss of volume; its 20% threshold for progression is a 73% gain. Small errors in a line become large ones in a volume, which is why the index measures the volume itself instead of inferring it.</p>
+          <figure class="tb-cube-fig" id="tbCube">
+            <svg viewBox="0 0 360 250" role="img" aria-label="Curve of volume change against diameter change"></svg>
+            <label class="tb-cube-ctl"><span>Diameter change <b data-out="d"></b> &rarr; volume <b data-out="v"></b></span><input type="range" min="-60" max="40" step="1" value="-30" aria-label="Diameter change"></label>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Whole body -->
+  <section class="section section-dark" id="body">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="overline">Five Lesions or All of Them</span>
+        <h2>Where the Disease Goes</h2>
+        <p>RECIST follows up to five target lesions and describes the rest qualitatively. When disease responds in one place and grows in another, the target sum can tell one story while the body tells another. Choose a pattern and move through 24 weeks.</p>
+      </div>
+
+      <div class="tb-body fade-in" id="tbBody">
+        <div class="tb-body-stage">
+          <svg class="tb-body-svg" viewBox="0 0 400 520" role="img" aria-label="Illustrative patient with five target lesions and nine non-target lesions">
+            <defs>
+              <radialGradient id="tbSkin" cx="50%" cy="40%" r="65%"><stop offset="0" stop-color="#3D3D52" stop-opacity=".55"/><stop offset="1" stop-color="#1A1A2E" stop-opacity=".1"/></radialGradient>
+            </defs>
+            <g class="tb-anat">
+              <ellipse cx="200" cy="46" rx="34" ry="40"/>
+              <path d="M178 82h44v24h-44z"/>
+              <path d="M120 112c20-10 50-14 80-14s60 4 80 14c18 10 26 30 28 56l6 150c2 40-8 80-22 112-10 22-30 34-50 40-14 4-28 6-42 6s-28-2-42-6c-20-6-40-18-50-40-14-32-24-72-22-112l6-150c2-26 10-46 28-56z" class="tb-torso"/>
+              <path d="M146 140c-22 8-30 50-28 92 2 34 12 58 32 62 16 3 26-12 28-34 3-40 0-84-8-106-5-12-14-17-24-14z" class="tb-organ"/>
+              <path d="M254 140c22 8 30 50 28 92-2 34-12 58-32 62-16 3-26-12-28-34-3-40 0-84 8-106 5-12 14-17 24-14z" class="tb-organ"/>
+              <path d="M120 290c30-12 80-14 112-4 12 4 14 16 6 26-18 24-56 44-92 44-20 0-32-12-34-28-2-16 0-32 8-38z" class="tb-organ"/>
+              <path d="M200 120v330" class="tb-spine"/>
+              <path d="M140 440c20 16 40 22 60 22s40-6 60-22" class="tb-organ-line"/>
+            </g>
+            <g class="tb-lesions"></g>
+          </svg>
+          <div class="tb-week" aria-hidden="true"><span>Week</span><b data-out="week"></b></div>
+        </div>
+        <div class="tb-body-panel">
+          <div class="ds-seg ar-seg" role="group" aria-label="Choose a view">
+            <button type="button" class="ds-seg-btn" data-view="recist" aria-pressed="false">RECIST View</button>
+            <button type="button" class="ds-seg-btn" data-view="all" aria-pressed="true">Whole-Body View</button>
+          </div>
+          <div class="tb-scen" role="group" aria-label="Choose a disease pattern">
+            <button type="button" class="tb-scen-btn" data-scen="mixed" aria-pressed="true"><b>Mixed response</b><span>Targets shrink; disease grows elsewhere</span></button>
+            <button type="button" class="tb-scen-btn" data-scen="uniform" aria-pressed="false"><b>Uniform response</b><span>Every lesion shrinks together</span></button>
+            <button type="button" class="tb-scen-btn" data-scen="creep" aria-pressed="false"><b>Slow growth</b><span>Every lesion grows 15% in diameter</span></button>
+          </div>
+          <label class="tb-time"><span>Time on treatment</span><input type="range" name="t" min="0" max="24" step="1" value="24" aria-label="Weeks on treatment"></label>
+          <div class="tb-read" aria-live="polite">
+            <div class="tb-read-row"><span class="tb-read-k">Target sum of diameters</span><b data-out="sum"></b><em data-out="sumCat"></em></div>
+            <div class="tb-read-row is-point"><span class="tb-read-k">Total tumor volume</span><b data-out="tot"></b><em data-out="totNote"></em></div>
+            <div class="tb-read-row"><span class="tb-read-k">Disease outside the targets</span><b data-out="non"></b><em data-out="nonNote"></em></div>
+          </div>
+          <div class="tb-share">
+            <span class="tb-share-k">Share of all disease inside the five targets</span>
+            <div class="tb-share-bar"><i data-bar="share"></i></div>
+            <b data-out="share"></b>
+          </div>
+        </div>
+      </div>
+      <p class="ar-fig-note ar-fig-note-dark fade-in"><span class="ar-fig-tag">Figure 2</span> An illustrative patient, not trial data. Volumes treat each lesion as a sphere. RECIST can also call progression when non-target disease grows &ldquo;unequivocally&rdquo; or a new lesion appears; that call is qualitative, and it is the part of the assessment readers most often disagree on.</p>
+    </div>
+  </section>
+
+  <!-- Continuous -->
+  <section class="section" id="continuous">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="overline">Four Boxes or a Number</span>
+        <h2>A Continuous Endpoint Needs Fewer Patients</h2>
+        <p>Response rate turns each patient&rsquo;s change in tumor burden into yes or no: at most one bit. A continuous measure keeps the whole change. Under simple assumptions, that difference shows up directly in trial size.</p>
+      </div>
+
+      <div class="tb-power fade-in">
+        <figure class="ar-fig" id="tbPower">
+          <figcaption class="ar-fig-head"><span class="ar-fig-tag">Figure 3</span>Patients per arm to detect the same drug effect</figcaption>
+          <div class="ar-controls">
+            <label><span>True drug effect on mean tumor change <b data-out="eff"></b></span><input type="range" name="eff" min="5" max="40" step="1" value="15"></label>
+            <label><span>Spread of patient responses (SD) <b data-out="sd"></b></span><input type="range" name="sd" min="15" max="60" step="1" value="35"></label>
+          </div>
+          <div class="tb-dist" aria-hidden="true"><svg viewBox="0 0 560 150"></svg></div>
+          <div class="tb-nbars">
+            <div class="tb-nbar"><span>Response rate<small data-out="orr"></small></span><i><b data-bar="bin"></b></i><em data-out="nBin"></em></div>
+            <div class="tb-nbar is-point"><span>Continuous change<small>mean percent change</small></span><i><b data-bar="cont"></b></i><em data-out="nCont"></em></div>
+          </div>
+          <p class="tb-ratio" aria-live="polite"><b data-out="ratio"></b> <span data-out="ratioText"></span></p>
+          <p class="ar-fig-note">A model for illustration: percent change is normally distributed in each arm, the control arm is centered on no change, response means a fall of 30% or more, two-sided &alpha; = 0.05, 80% power. It assumes both endpoints are measured equally well and predict benefit equally well, which is exactly what validation must test.</p>
+        </figure>
+        <div class="tb-power-text">
+          <h3 class="ds-subhead">What a Threshold Throws Away</h3>
+          <ul class="feature-list">
+            <li>A patient whose burden fell 29% and one whose burden rose 19% are both &ldquo;stable disease.&rdquo;</li>
+            <li>A four-level category carries at most two bits of information; a binary response, one.</li>
+            <li>Across 14 FDA trials in advanced lung cancer, response rate did not track overall survival at the trial level (R&sup2; 0.09).</li>
+          </ul>
+          <p class="ar-honest"><b>The open question.</b> Fewer patients only matters if the continuous measure predicts survival. Whether whole-body volume does so across solid tumors is the question the index is being built to answer, on trial data with known outcomes.</p>
+          <cite class="tb-cite">Blumenthal et al., J Clin Oncol 2015 &middot; Khozin, The Broken Instrument, 2026</cite>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Evidence -->
+  <section class="section section-gray" id="evidence">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="overline">The Published Case for Volume</span>
+        <h2>What the Evidence Shows So Far</h2>
+        <p>The index builds on two decades of work on volumetric measurement, much of it by Dr. Binsheng Zhao and Dr. Lawrence H. Schwartz, now the autoRECIST leads. More recent studies in other diseases test AI-derived whole-body volume against survival.</p>
+      </div>
+
+      <div class="tb-ev fade-in">
+        <figure class="ar-fig" id="tbPrec">
+          <figcaption class="ar-fig-head"><span class="ar-fig-tag">Figure 4</span>Measurement noise on a same-day repeat scan, against each method&rsquo;s response thresholds</figcaption>
+          <div class="ds-seg ar-seg ar-seg-light" role="group" aria-label="Choose a measurement">
+            <button type="button" class="ds-seg-btn" data-m="uni" aria-pressed="false">One Diameter</button>
+            <button type="button" class="ds-seg-btn" data-m="bi" aria-pressed="false">Two Diameters</button>
+            <button type="button" class="ds-seg-btn" data-m="vol" aria-pressed="true">Volume</button>
+          </div>
+          <div class="tb-prec"><svg viewBox="0 0 560 150" role="img" aria-label="Noise band compared with response thresholds"></svg></div>
+          <div class="ar-mini-stats" aria-live="polite">
+            <div><b data-out="loa"></b><span>95% limits of agreement</span></div>
+            <div class="is-point"><b data-out="toPr"></b><span>Noise as a share of the response threshold</span></div>
+            <div><b data-out="toPd"></b><span>Noise as a share of the progression threshold</span></div>
+          </div>
+          <p class="ar-fig-note">Limits from 32 patients with lung cancer scanned twice within 15 minutes, computer-aided measurement. Thresholds: RECIST for one diameter, WHO for two, sphere-equivalent of RECIST for volume. <cite>Zhao et al., Radiology 2009 &middot; <a href="https://doi.org/10.1148/radiol.2522081593" target="_blank" rel="noopener">doi:10.1148/radiol.2522081593</a></cite></p>
+        </figure>
+
+        <div class="tb-ev-cards">
+          <article class="tb-ev-card">
+            <span class="tb-ev-tag">Lung cancer &middot; 2010</span>
+            <h3>Volume Separated Sensitive Tumors Better</h3>
+            <p>In 48 patients given gefitinib for three weeks before surgery, volume change identified tumors with sensitizing <i>EGFR</i> mutations better than diameter change (P = 0.009). A volume decrease of more than 24.9% gave 90% sensitivity and 89% specificity.</p>
+            <cite>Zhao et al., Clin Cancer Res 2010 &middot; <a href="https://doi.org/10.1158/1078-0432.CCR-10-0125" target="_blank" rel="noopener">doi</a></cite>
+          </article>
+          <article class="tb-ev-card">
+            <span class="tb-ev-tag">Lymphoma &middot; PET &middot; 2021</span>
+            <h3>Deep Learning Approached Expert Whole-Body Volume</h3>
+            <p>In 301 patients from the REMARC trial, a convolutional network estimated total metabolic tumor volume that predicted progression-free survival (HR 2.3) and overall survival (HR 2.8), close to expert measurement (HR 2.6 and 3.7).</p>
+            <cite>Capobianco et al., J Nucl Med 2021 &middot; <a href="https://doi.org/10.2967/jnumed.120.242412" target="_blank" rel="noopener">doi</a></cite>
+          </article>
+        </div>
+      </div>
+
+      <div class="tb-artimes fade-in">
+        <div class="tb-artimes-text">
+          <span class="overline">The Lancet Oncology &middot; 2026</span>
+          <h3>AI Volume Against Diameters, Trial by Trial</h3>
+          <p>ARTIMES built AI-assisted volumetric response criteria for pleural mesothelioma from 10,926 CT scans in 2,080 patients, then tested them in eight clinical trials. Volumetric progression-free survival tracked overall survival across trials; diameter-based progression-free survival did not.</p>
+          <p class="tb-artimes-why">Mesothelioma grows as a rind, which diameters capture poorly, so it is a demanding test case rather than a typical one. The result shows what volume can do; it does not show what it will do in every tumor type.</p>
+          <cite>Lipman et al., Lancet Oncol 2026 &middot; <a href="https://doi.org/10.1016/S1470-2045(26)00084-7" target="_blank" rel="noopener">doi:10.1016/S1470-2045(26)00084-7</a></cite>
+        </div>
+        <div class="tb-artimes-chart">
+          <div class="tb-ac-group">
+            <h4>Trial-level R&sup2;, PFS against overall survival</h4>
+            <div class="ar-ev-bar is-ai"><span>AI volume</span><i><b style="width:88%"></b></i><em>0.88</em></div>
+            <div class="ar-ev-bar is-rad"><span>mRECIST</span><i><b style="width:6%"></b></i><em>0.06</em></div>
+          </div>
+          <div class="tb-ac-group">
+            <h4>Patient-level prognosis, concordance index</h4>
+            <div class="ar-ev-bar is-ai"><span>AI volume</span><i><b style="width:83%"></b></i><em>0.83</em></div>
+            <div class="ar-ev-bar is-rad"><span>mRECIST</span><i><b style="width:73%"></b></i><em>0.73</em></div>
+          </div>
+          <div class="tb-ac-group">
+            <h4>Median days to detected progression</h4>
+            <div class="ar-ev-bar is-ai"><span>AI volume</span><i><b style="width:76.5%"></b></i><em>124</em></div>
+            <div class="ar-ev-bar is-rad"><span>mRECIST</span><i><b style="width:100%"></b></i><em>162</em></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section class="section" id="build">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="overline">How the Index Is Computed</span>
+        <h2>A Volume Is a Sum of Slices</h2>
+        <p>A CT scan is a stack of thin cross-sections. Outline the tumor on every slice, multiply each area by the slice thickness, and add them up. Done by hand for every lesion in the body, this is impractical in a trial. Done by a model, it returns the same answer every time.</p>
+      </div>
+
+      <figure class="ar-fig tb-slices fade-in" id="tbSlices">
+        <figcaption class="ar-fig-head"><span class="ar-fig-tag">Figure 5</span>Integrating one lesion, slice by slice</figcaption>
+        <div class="tb-slices-grid">
+          <div class="tb-slice-view">
+            <canvas role="img" aria-label="Axial cross-section of the lesion at the selected slice"></canvas>
+            <span class="tb-slice-label" data-out="sliceLabel"></span>
+          </div>
+          <div class="tb-slice-profile">
+            <svg viewBox="0 0 420 220" role="img" aria-label="Cross-sectional area on each slice"></svg>
+            <div class="tb-slice-ctl">
+              <input type="range" min="1" max="24" step="1" value="24" aria-label="Slice">
+              <button type="button" class="btn btn-secondary btn-sm" data-act="play">Scan Through <span class="arrow">&rarr;</span></button>
+            </div>
+          </div>
+        </div>
+        <div class="ar-mini-stats" aria-live="polite">
+          <div><b data-out="area"></b><span>Area on this slice</span></div>
+          <div class="is-point"><b data-out="cum"></b><span>Volume so far</span></div>
+          <div><b data-out="dia2"></b><span>Longest axial diameter so far</span></div>
+        </div>
+        <p class="ar-fig-note">A synthetic lesion on 24 slices of 2.5&nbsp;mm. The diameter stops changing once the widest slice has passed; the volume keeps counting.</p>
+      </figure>
+
+      <div class="ar-pipeline fade-in">
+        <h3 class="ds-subhead pg-subhead">From Scan to Index</h3>
+        <ol class="ar-steps">
+          <li><span class="ar-step-n">01</span><h4>Curate</h4><p>De-identified CT from Project Data Sphere, paired with the outcomes recorded in each trial.</p></li>
+          <li><span class="ar-step-n">02</span><h4>Segment</h4><p>A three-dimensional deep learning model outlines every lesion it finds, in every organ.</p></li>
+          <li><span class="ar-step-n">03</span><h4>Sum</h4><p>Lesion volumes add up to whole-body burden at each time point, tracked as a continuous change.</p></li>
+          <li><span class="ar-step-n">04</span><h4>Validate</h4><p>Test reproducibility, agreement with readers, and above all the link to survival, to a standard suitable for regulatory review.</p></li>
+          <li><span class="ar-step-n">05</span><h4>Audit</h4><p>Run on the SAS pipeline, built for medical images, so every number can be traced to its inputs.</p></li>
+        </ol>
+      </div>
+
+      <div class="tb-open fade-in">
+        <h3 class="ds-subhead">What Validation Has to Settle</h3>
+        <div class="tb-open-grid">
+          <div><span class="ar-step-n">A</span><h4>Thresholds</h4><p>Which change in whole-body volume is meaningful, set from data instead of converted from diameters.</p></div>
+          <div><span class="ar-step-n">B</span><h4>Survival</h4><p>Whether volume change predicts overall survival at the patient and trial level, tumor type by tumor type.</p></div>
+          <div><span class="ar-step-n">C</span><h4>Hard Disease</h4><p>Bone, peritoneal, and diffuse disease that RECIST calls non-measurable, where volume may matter most.</p></div>
+          <div><span class="ar-step-n">D</span><h4>Scanners</h4><p>Stability across scanners, slice thicknesses, and reconstruction settings used in real trials and clinics.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Timeline -->
+  <section class="section section-gray" id="milestones">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="overline">Timeline</span>
+        <h2>The Road to Volume</h2>
+      </div>
+      <ol class="pg-milestones fade-in">
+        <li><time>2009</time><div><span class="pg-ms-cat">Standard</span><p><strong>RECIST 1.1 defers volume</strong>, concluding there was not yet enough standardization or evidence to abandon the diameter.</p></div></li>
+        <li><time>2009</time><div><span class="pg-ms-cat">Evidence</span><p><strong>Same-day repeat CT</strong> shows computer-aided volume measurement is highly reproducible (Zhao et al., <em>Radiology</em>).</p></div></li>
+        <li><time>2010</time><div><span class="pg-ms-cat">Evidence</span><p><strong>Volume outperforms diameter</strong> in separating sensitive from resistant lung tumors (Zhao et al., <em>Clin Cancer Res</em>).</p></div></li>
+        <li class="is-landmark"><time>2017</time><div><span class="pg-ms-cat">Regulatory</span><p><strong>FDA pools 13,677 paired reads</strong> from registration trials; readers agree on response about 70% of the time.</p></div></li>
+        <li><time>2017</time><div><span class="pg-ms-cat">Program</span><p><strong>Images and Algorithms begins</strong> at Project Data Sphere, starting with autoRECIST.</p></div></li>
+        <li class="is-landmark"><time>2025</time><div><span class="pg-ms-cat">Convening</span><p><strong>TTBI demonstrated</strong> with autoRECIST at the CEO Roundtable on Cancer Annual Meeting, with SAS Institute.</p></div></li>
+        <li><time>2026</time><div><span class="pg-ms-cat">Field</span><p><strong>AI volumetric criteria</strong> outperform diameters as a survival surrogate in mesothelioma trials (ARTIMES, <em>Lancet Oncol</em>).</p></div></li>
+        <li class="is-next"><time>Next</time><div><span class="pg-ms-cat">Program</span><p><strong>Model development</strong> on de-identified PDS imaging, followed by validation suitable for regulatory review.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- People -->
+  <section class="section" id="people">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="overline">Team and Partners</span>
+        <h2>Who Is Building It</h2>
+      </div>
+      <ul class="pg-people fade-in">
+        <li><h4>Dr. Sean Khozin</h4><span>CEO Roundtable on Cancer and Project Data Sphere</span><p>Chief Executive Officer of both organizations; formerly at the FDA, where the 13,677 paired reads were pooled.</p></li>
+        <li><h4>Gail Stephens and Ella Pavlechko</h4><span>SAS Institute</span><p>Presented the TTBI and autoRECIST demonstration at the 2025 Annual Meeting.</p></li>
+        <li><h4>Dr. Lawrence H. Schwartz and Dr. Binsheng Zhao</h4><span>Columbia University Irving Medical Center</span><p>autoRECIST leads, whose volumetric studies underpin the case for measuring volume.</p></li>
+      </ul>
+      <div class="pg-partner-cols fade-in">
+        <div><h3 class="ds-subhead">Technology</h3><ul class="feature-list"><li>SAS Institute, which hosts the Project Data Sphere platform and analytics environment at no cost and co-develops the index</li></ul></div>
+        <div><h3 class="ds-subhead">Data</h3><ul class="feature-list"><li>De-identified oncology trial imaging contributed to Project Data Sphere by its data providers</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- References -->
+  <section class="section section-gray" id="references">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="overline">Sources</span>
+        <h2>References</h2>
+      </div>
+      <ol class="pg-refs fade-in">
+        <li><span class="ds-pub-year">2009</span><p>Eisenhauer EA, Therasse P, Bogaerts J, Schwartz LH, et al. New response evaluation criteria in solid tumours: revised RECIST guideline (version 1.1). <em>Eur J Cancer</em> 2009;45(2):228&ndash;247. <a href="https://doi.org/10.1016/j.ejca.2008.10.026" target="_blank" rel="noopener">doi</a></p></li>
+        <li><span class="ds-pub-year">2009</span><p>Zhao B, James LP, Moskowitz CS, et al., Schwartz LH. Evaluating variability in tumor measurements from same-day repeat CT scans of patients with non-small cell lung cancer. <em>Radiology</em> 2009;252(1):263&ndash;272. <a href="https://doi.org/10.1148/radiol.2522081593" target="_blank" rel="noopener">doi</a></p></li>
+        <li><span class="ds-pub-year">2010</span><p>Zhao B, Oxnard GR, Moskowitz CS, et al., Schwartz LH. A pilot study of volume measurement as a method of tumor response evaluation to aid biomarker development. <em>Clin Cancer Res</em> 2010;16(18):4647&ndash;4653. <a href="https://doi.org/10.1158/1078-0432.CCR-10-0125" target="_blank" rel="noopener">doi</a></p></li>
+        <li><span class="ds-pub-year">2015</span><p>Blumenthal GM, Karuri SW, Zhang H, et al. Overall response rate, progression-free survival, and overall survival with targeted and standard therapies in advanced non-small-cell lung cancer. <em>J Clin Oncol</em> 2015;33(9):1008&ndash;1014. <a href="https://doi.org/10.1200/JCO.2014.59.0489" target="_blank" rel="noopener">doi</a></p></li>
+        <li><span class="ds-pub-year">2021</span><p>Capobianco N, Meignan M, Cottereau AS, et al., Buvat I. Deep-learning <sup>18</sup>F-FDG uptake classification enables total metabolic tumor volume estimation in diffuse large B-cell lymphoma. <em>J Nucl Med</em> 2021;62(1):30&ndash;36. <a href="https://doi.org/10.2967/jnumed.120.242412" target="_blank" rel="noopener">doi</a></p></li>
+        <li><span class="ds-pub-year">2026</span><p>Lipman KBWG, Wittenberg R, et al., Trebeschi S. Development and validation of artificial intelligence-assisted volumetric response criteria in pleural mesothelioma (ARTIMES). <em>Lancet Oncol</em> 2026;27(7):879&ndash;892. <a href="https://doi.org/10.1016/S1470-2045(26)00084-7" target="_blank" rel="noopener">doi</a></p></li>
+        <li><span class="ds-pub-year">2026</span><p>Khozin S. The Broken Instrument Beneath the Evidence. PhyusionBio, 2026. <a href="https://www.insights.phyusionbio.com/p/the-broken-instrument-beneath-the" target="_blank" rel="noopener">Essay</a> &middot; <a href="https://www.seankhozin.com/topology/#broken-instrument" target="_blank" rel="noopener">Interactive version</a></p></li>
+      </ol>
+      <p class="ds-note fade-in">Figures 1, 2, 3, and 5 are models or illustrations, not trial results. Figure 4 and the ARTIMES chart report published values.</p>
+    </div>
+  </section>
+
+  <!-- Related programs -->
+  <section class="section section-sm" id="related">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="overline">More Programs</span>
+        <h2>Related Work</h2>
+      </div>
+      <div class="pg-related fade-in">
+        <a href="autorecist.html" class="pg-rel"><span class="pg-path-who">Imaging and AI</span><h3>autoRECIST</h3><p>Two readers agree only about 70% of the time. Making RECIST reproducible.</p><span class="card-link">Explore the program <span class="arrow">&rarr;</span></span></a>
+        <a href="project-data-sphere.html" class="pg-rel"><span class="pg-path-who">Platform</span><h3>Project Data Sphere</h3><p>Open access to 252+ de-identified oncology trials.</p><span class="card-link">Explore <span class="arrow">&rarr;</span></span></a>
+        <a href="iraes.html" class="pg-rel"><span class="pg-path-who">Immunotherapy Safety</span><h3>Immune-Related Adverse Events</h3><p>42 consensus definitions, a new ICD-10-CM code, and AI detection.</p><span class="card-link">Explore the program <span class="arrow">&rarr;</span></span></a>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="container">
+      <h2>Measure All of It</h2>
+      <p>Sponsors, imaging groups, and regulators can contribute trial imaging, validation cohorts, and expertise to the Total Tumor Burden Index.</p>
+      <div class="cta-buttons">
+        <a href="contact.html" class="btn btn-primary btn-lg">Get Involved <span class="arrow">&rarr;</span></a>
+        <a href="donate.html" class="btn btn-secondary btn-lg">Support the Program</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a href="index.html" class="footer-logo">
+            <span class="name">CEO Roundtable on Cancer</span>
+          </a>
+          <p>Making continual progress toward the elimination of cancer as a personal disease and public health problem since 2001.</p>
+          <p class="footer-address">1204 Village Market Place, Suite 288<br>Morrisville, NC 27560<br>(919) 531-3123</p>
+        </div>
+        <div class="footer-col">
+          <h4>Organization</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="about.html#leadership">Leadership</a></li>
+            <li><a href="members.html">Members</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="donate.html">Donate</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Initiatives</h4>
+          <ul>
+            <li><a href="initiatives.html#gold-standard">Gold Standard</a></li>
+            <li><a href="project-data-sphere.html">Project Data Sphere</a></li>
+            <li><a href="autorecist.html">autoRECIST</a></li>
+            <li><a href="ttbi.html">TTBI</a></li>
+            <li><a href="iraes.html">irAEs</a></li>
+            <li><a href="initiatives.html#start-clauses">START Clauses</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="news.html">News &amp; Press</a></li>
+            <li><a href="https://www.linkedin.com/company/ceoroundtableoncancer" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://x.com/ceocancerfight" target="_blank" rel="noopener">X (Twitter)</a></li>
+            <li><a href="https://www.youtube.com/@PrecisionSignals" target="_blank" rel="noopener">YouTube</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 CEO Roundtable on Cancer. All rights reserved. 501(c)(3) Nonprofit Organization.</span>
+        <div class="footer-social">
+          <a href="https://www.linkedin.com/company/ceoroundtableoncancer" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
+          <a href="https://x.com/ceocancerfight" target="_blank" rel="noopener" aria-label="X">X</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/program.js"></script>
+  <script src="js/ttbi.js"></script>
+</body>
+</html>
