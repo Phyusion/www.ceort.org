@@ -92,7 +92,7 @@
   })();
 
   /* ---------- Organ-system explorer (bar chart as tabs) and code anatomy ---------- */
-  $$('.pg-organ-list, .pg-bars, .pg-code-parts').forEach(function (tl) { tabs(tl); });
+  $$('.pg-organ-list, .pg-bars, .pg-code-parts, [data-tabs]').forEach(function (tl) { tabs(tl); });
 
   /* ---------- Milestone filter ---------- */
   (function () {
