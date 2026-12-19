@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Total Tumor Burden Index: Volumetric Tumor Measurement - CEO Roundtable on Cancer</title>
-  <meta name="description" content="RECIST measures one line across at most five tumors. The Total Tumor Burden Index, a Project Data Sphere program with SAS Institute, measures the volume of all disease from routine CT.">
+  <meta name="description" content="RECIST measures one line across at most five tumors. The Total Tumor Burden Index, a Project Data Sphere program, measures the volume of all disease from routine CT.">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#1a1a2e">
   <link rel="canonical" href="https://www.ceort.org/ttbi.html">
@@ -14,7 +14,7 @@
   <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Total Tumor Burden Index: Measure All of It">
-  <meta property="og:description" content="A continuous, three-dimensional, machine-read measure of whole-body tumor burden, built on de-identified Project Data Sphere imaging with SAS Institute.">
+  <meta property="og:description" content="A continuous, three-dimensional, machine-read measure of whole-body tumor burden, built on de-identified Project Data Sphere imaging.">
   <meta property="og:url" content="https://www.ceort.org/ttbi.html">
   <meta property="og:image" content="https://www.ceort.org/images/ttbi.png">
   <meta property="og:site_name" content="CEO Roundtable on Cancer">
@@ -105,7 +105,6 @@
         <li><a href="#evidence">Evidence</a></li>
         <li><a href="#build">How It Works</a></li>
         <li><a href="#milestones">Timeline</a></li>
-        <li><a href="#people">People</a></li>
         <li><a href="#references">References</a></li>
       </ul>
     </div>
@@ -119,7 +118,7 @@
           <div class="section-header section-header-left">
             <span class="overline">Executive Summary</span>
             <h2>From a Line to a Volume</h2>
-            <p>Tumors grow in three dimensions, in many places at once. The instrument that decides whether a cancer drug works measures one dimension in a handful of places. With SAS Institute, we are building a deep learning model that measures whole-body tumor burden from the CT scans patients already receive.</p>
+            <p>Tumors grow in three dimensions, in many places at once. The instrument that decides whether a cancer drug works measures one dimension in a handful of places. We are building a deep learning model that measures whole-body tumor burden from the CT scans patients already receive.</p>
             <p>autoRECIST makes today&rsquo;s rules reproducible. The Total Tumor Burden Index proposes the next ones: a continuous measure of all disease, computed the same way in a trial and in the clinic.</p>
           </div>
         </div>
@@ -129,7 +128,8 @@
             <div><dt>Goal</dt><dd>A volumetric, three-dimensional measure of whole-body tumor burden, as an alternative to one-dimensional RECIST measurement.</dd></div>
             <div><dt>Input</dt><dd>Routine CT imaging, the method used to assess most solid tumors.</dd></div>
             <div><dt>Data</dt><dd>De-identified Project Data Sphere imaging for model development.</dd></div>
-            <div><dt>Partner</dt><dd>SAS Institute, which hosts the PDS platform and co-develops the index on a pipeline built for medical images and auditable by design.</dd></div>
+            <div><dt>Data</dt><dd>De-identified oncology trial imaging contributed to Project Data Sphere by its data providers.</dd></div>
+            <div><dt>Platform</dt><dd>Project Data Sphere, supported by SAS Institute.</dd></div>
             <div><dt>Path</dt><dd>Development, then validation suitable for regulatory review.</dd></div>
             <div><dt>Status</dt><dd>Current program; demonstrated at the 2025 CEO Roundtable on Cancer Annual Meeting.</dd></div>
           </dl>
@@ -298,7 +298,7 @@
       <div class="section-header fade-in">
         <span class="overline">The Published Case for Volume</span>
         <h2>What the Evidence Shows So Far</h2>
-        <p>The index builds on two decades of work on volumetric measurement, much of it by Dr. Binsheng Zhao and Dr. Lawrence H. Schwartz, now the autoRECIST leads. More recent studies in other diseases test AI-derived whole-body volume against survival.</p>
+        <p>The index builds on two decades of work on volumetric measurement, including the repeat-scan and early-response studies cited here. More recent studies in other diseases test AI-derived whole-body volume against survival.</p>
       </div>
 
       <div class="tb-ev fade-in">
@@ -402,7 +402,7 @@
           <li><span class="ar-step-n">02</span><h4>Segment</h4><p>A three-dimensional deep learning model outlines every lesion it finds, in every organ.</p></li>
           <li><span class="ar-step-n">03</span><h4>Sum</h4><p>Lesion volumes add up to whole-body burden at each time point, tracked as a continuous change.</p></li>
           <li><span class="ar-step-n">04</span><h4>Validate</h4><p>Test reproducibility, agreement with readers, and above all the link to survival, to a standard suitable for regulatory review.</p></li>
-          <li><span class="ar-step-n">05</span><h4>Audit</h4><p>Run on the SAS pipeline, built for medical images, so every number can be traced to its inputs.</p></li>
+          <li><span class="ar-step-n">05</span><h4>Audit</h4><p>Run on an auditable pipeline built for medical images, so every number can be traced to its inputs.</p></li>
         </ol>
       </div>
 
@@ -431,29 +431,10 @@
         <li><time>2010</time><div><span class="pg-ms-cat">Evidence</span><p><strong>Volume outperforms diameter</strong> in separating sensitive from resistant lung tumors (Zhao et al., <em>Clin Cancer Res</em>).</p></div></li>
         <li class="is-landmark"><time>2017</time><div><span class="pg-ms-cat">Regulatory</span><p><strong>FDA pools 13,677 paired reads</strong> from registration trials; readers agree on response about 70% of the time.</p></div></li>
         <li><time>2017</time><div><span class="pg-ms-cat">Program</span><p><strong>Images and Algorithms begins</strong> at Project Data Sphere, starting with autoRECIST.</p></div></li>
-        <li class="is-landmark"><time>2025</time><div><span class="pg-ms-cat">Convening</span><p><strong>TTBI demonstrated</strong> with autoRECIST at the CEO Roundtable on Cancer Annual Meeting, with SAS Institute.</p></div></li>
+        <li class="is-landmark"><time>2025</time><div><span class="pg-ms-cat">Convening</span><p><strong>TTBI demonstrated</strong> with autoRECIST at the CEO Roundtable on Cancer Annual Meeting.</p></div></li>
         <li><time>2026</time><div><span class="pg-ms-cat">Field</span><p><strong>AI volumetric criteria</strong> outperform diameters as a survival surrogate in mesothelioma trials (ARTIMES, <em>Lancet Oncol</em>).</p></div></li>
         <li class="is-next"><time>Next</time><div><span class="pg-ms-cat">Program</span><p><strong>Model development</strong> on de-identified PDS imaging, followed by validation suitable for regulatory review.</p></div></li>
       </ol>
-    </div>
-  </section>
-
-  <!-- People -->
-  <section class="section" id="people">
-    <div class="container">
-      <div class="section-header fade-in">
-        <span class="overline">Team and Partners</span>
-        <h2>Who Is Building It</h2>
-      </div>
-      <ul class="pg-people fade-in">
-        <li><h4>Dr. Sean Khozin</h4><span>CEO Roundtable on Cancer and Project Data Sphere</span><p>Chief Executive Officer of both organizations; formerly at the FDA, where the 13,677 paired reads were pooled.</p></li>
-        <li><h4>Gail Stephens and Ella Pavlechko</h4><span>SAS Institute</span><p>Presented the TTBI and autoRECIST demonstration at the 2025 Annual Meeting.</p></li>
-        <li><h4>Dr. Lawrence H. Schwartz and Dr. Binsheng Zhao</h4><span>Columbia University Irving Medical Center</span><p>autoRECIST leads, whose volumetric studies underpin the case for measuring volume.</p></li>
-      </ul>
-      <div class="pg-partner-cols fade-in">
-        <div><h3 class="ds-subhead">Technology</h3><ul class="feature-list"><li>SAS Institute, which hosts the Project Data Sphere platform and analytics environment at no cost and co-develops the index</li></ul></div>
-        <div><h3 class="ds-subhead">Data</h3><ul class="feature-list"><li>De-identified oncology trial imaging contributed to Project Data Sphere by its data providers</li></ul></div>
-      </div>
     </div>
   </section>
 
