@@ -6347,5 +6347,3 @@ body:not(.protected-unlocked) .lock-bar {
   .px-tick-em { font-size: 16px; }
   .px-val { font-size: 19px; }
 }
-.pg-partner-cols.ar-partners3 { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-9); }
-@media (max-width: 1024px) { .pg-partner-cols.ar-partners3 { grid-template-columns: 1fr; gap: var(--space-7); } }
